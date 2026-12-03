@@ -1,12 +1,12 @@
 {
- "collected": "2026-12-02",
- "updated_at": "2026-12-02T06:53+02:00",
+ "collected": "2026-12-03",
+ "updated_at": "2026-12-03T05:53+02:00",
  "stores": {
   "yeshchesed": {
-   "updated": "2026-12-02T06:53+02:00",
-   "items_in_file": 7852,
-   "deals_in_file": 2416,
-   "matched_list": 1175
+   "updated": "2026-12-03T05:53+02:00",
+   "items_in_file": 7843,
+   "deals_in_file": 2419,
+   "matched_list": 1174
   },
   "osherad_lod": {
    "updated": "2026-11-30T22:27+02:00",
@@ -168,7 +168,7 @@
       "price": 12.5,
       "terms": "ישח 2ב25 אורז בסמטי סלקטד 1 ק\"ג",
       "min_qty": 2,
-      "until": "2026-12-02",
+      "until": "2026-12-03",
       "club_only": true
      }
     },
@@ -1814,10 +1814,10 @@
     "yeshchesed": {
      "price": 13.9,
      "deal": {
-      "price": 11.0,
-      "terms": "ישח 2ב22 משקאות חלב טרה בבקבוק 1 ליטר",
-      "min_qty": 2,
-      "until": "2026-12-12",
+      "price": 7.9,
+      "terms": "ישח 7.90 משקאות חלב טרה 1 ל   מעל 100 שח",
+      "min_qty": 1,
+      "until": "2026-12-13",
       "club_only": true
      }
     },
@@ -2321,7 +2321,7 @@
   },
   {
    "barcode": "7290016096811",
-   "name": "ממרח טונה 160*4 גרם",
+   "name": "ממרח טונה 4*160 גרם",
    "unit": "640 גרם",
    "brand": "פילטונה",
    "category": "טונה",
@@ -6530,17 +6530,17 @@
      "deal": null
     },
     "osherad_lod": {
-     "price": 31.9,
+     "price": 29.9,
      "deal": null,
      "match": {
       "by": "name",
       "score": 0.676,
-      "name_in_store": "שוקיים עוף קפוא פרימ",
+      "name_in_store": "שוקיים עוף קפוא קהיל",
       "review": true
      }
     },
     "osherad_kiryat_ono": {
-     "price": 31.9,
+     "price": 29.9,
      "deal": null
     }
    }
@@ -6620,7 +6620,7 @@
   },
   {
    "barcode": "7290002505020",
-   "name": "שוקיים עוף קהילות מחיר ל",
+   "name": "שוקיים עוף קהילות קפוא",
    "unit": "ק\"ג (שקיל)",
    "brand": "שונות",
    "category": "עוף",
@@ -6629,18 +6629,24 @@
      "price": 44.9,
      "deal": {
       "price": 29.9,
-      "terms": "ישח 29.90 שוקיים עוף קהילות",
+      "terms": "ישח 29.90 שוקיים עוף קהילות קפוא",
       "min_qty": 0.01,
       "until": "2027-01-01",
       "club_only": true
      }
     },
     "osherad_lod": {
-     "price": 29.9,
-     "deal": null
+     "price": 31.9,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.684,
+      "name_in_store": "שוקיים עוף קפוא פרימ",
+      "review": true
+     }
     },
     "osherad_kiryat_ono": {
-     "price": 29.9,
+     "price": 31.9,
      "deal": null
     }
    }
@@ -25505,10 +25511,10 @@
     "yeshchesed": {
      "price": 13.9,
      "deal": {
-      "price": 11.0,
-      "terms": "ישח 2ב22 משקאות חלב טרה בבקבוק 1 ליטר",
-      "min_qty": 2,
-      "until": "2026-12-12",
+      "price": 7.9,
+      "terms": "ישח 7.90 משקאות חלב טרה 1 ל   מעל 100 שח",
+      "min_qty": 1,
+      "until": "2026-12-13",
       "club_only": true
      }
     }
@@ -25524,10 +25530,10 @@
     "yeshchesed": {
      "price": 13.9,
      "deal": {
-      "price": 11.0,
-      "terms": "ישח 2ב22 משקאות חלב טרה בבקבוק 1 ליטר",
-      "min_qty": 2,
-      "until": "2026-12-12",
+      "price": 7.9,
+      "terms": "ישח 7.90 משקאות חלב טרה 1 ל   מעל 100 שח",
+      "min_qty": 1,
+      "until": "2026-12-13",
       "club_only": true
      }
     }
@@ -26951,19 +26957,6 @@
   {
    "barcode": "7290020711007",
    "name": "מש.יוגורט מלבי 3.5% 480מ",
-   "unit": "480 מיליליטר",
-   "brand": "MKN",
-   "category": "יוגורט",
-   "prices": {
-    "yeshchesed": {
-     "price": 14.2,
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290019635567",
-   "name": "מש.יוגורט3%לאסי מנגו480מ",
    "unit": "480 מיליליטר",
    "brand": "MKN",
    "category": "יוגורט",
@@ -33953,7 +33946,7 @@
   },
   {
    "barcode": "7290018440438",
-   "name": "טונה בשמן זית 3*65 גרם",
+   "name": "טונה בשמן זית 65*3 גרם",
    "unit": "195 גרם",
    "brand": "קאלוו קונסרבס ס.ל.יו. ,",
    "category": "שמן",
@@ -34280,8 +34273,8 @@
     "yeshchesed": {
      "price": 44.9,
      "deal": {
-      "price": 34.9,
-      "terms": "ישח 34.90 ערכות שמן זית",
+      "price": 27.9,
+      "terms": "ישח 27.90 ערכות שמן זית מוצק-מות75",
       "min_qty": 1,
       "until": "2026-12-12",
       "club_only": true
@@ -34299,8 +34292,8 @@
     "yeshchesed": {
      "price": 49.9,
      "deal": {
-      "price": 34.9,
-      "terms": "ישח 34.90 ערכות שמן זית",
+      "price": 29.9,
+      "terms": "ישח 29.90 ערכות שמן זית נוזל-מות75",
       "min_qty": 1,
       "until": "2026-12-12",
       "club_only": true
