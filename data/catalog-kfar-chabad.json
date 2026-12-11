@@ -1,11 +1,11 @@
 {
- "collected": "2026-12-10",
- "updated_at": "2026-12-10T00:42+02:00",
+ "collected": "2026-12-11",
+ "updated_at": "2026-12-11T02:32+02:00",
  "stores": {
   "yeshchesed": {
-   "updated": "2026-12-10T00:42+02:00",
-   "items_in_file": 7833,
-   "deals_in_file": 2475,
+   "updated": "2026-12-11T02:32+02:00",
+   "items_in_file": 7823,
+   "deals_in_file": 2477,
    "matched_list": 1167
   },
   "osherad_lod": {
@@ -22948,19 +22948,6 @@
    }
   },
   {
-   "barcode": "7297507981366",
-   "name": "מוצץ אורטודנטי קרט L 4יח",
-   "unit": "1 יחידות",
-   "brand": "מיס שריתה בע\"מ",
-   "category": "אורז",
-   "prices": {
-    "yeshchesed": {
-     "price": 15.9,
-     "deal": null
-    }
-   }
-  },
-  {
    "barcode": "7297507981359",
    "name": "מוצץ אורטודנטי קרט M 4יח",
    "unit": "1 יחידות",
@@ -25734,6 +25721,19 @@
    }
   },
   {
+   "barcode": "7290002538837",
+   "name": "קרמבו ריבת חלב 8*25 גרם",
+   "unit": "200 גרם",
+   "brand": "גלידות קולרדו",
+   "category": "חלב",
+   "prices": {
+    "yeshchesed": {
+     "price": 11.9,
+     "deal": null
+    }
+   }
+  },
+  {
    "barcode": "7290019644255",
    "name": "רביעיית שוקולד חלב כרמית",
    "unit": "400 גרם",
@@ -26816,19 +26816,6 @@
    "prices": {
     "yeshchesed": {
      "price": 6.3,
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290020711007",
-   "name": "מש.יוגורט מלבי 3.5% 480מ",
-   "unit": "480 מיליליטר",
-   "brand": "MKN",
-   "category": "יוגורט",
-   "prices": {
-    "yeshchesed": {
-     "price": 14.2,
      "deal": null
     }
    }
@@ -31585,6 +31572,19 @@
    "prices": {
     "yeshchesed": {
      "price": 17.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290002505501",
+   "name": "כנפיים עוף טרי קהילות מח",
+   "unit": "ק\"ג (שקיל)",
+   "brand": null,
+   "category": "עוף",
+   "prices": {
+    "yeshchesed": {
+     "price": 19.9,
      "deal": null
     }
    }
