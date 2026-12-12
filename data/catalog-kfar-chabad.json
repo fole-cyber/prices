@@ -1,12 +1,12 @@
 {
- "collected": "2026-12-11",
- "updated_at": "2026-12-11T02:32+02:00",
+ "collected": "2026-12-12",
+ "updated_at": "2026-12-12T02:44+02:00",
  "stores": {
   "yeshchesed": {
-   "updated": "2026-12-11T02:32+02:00",
-   "items_in_file": 7823,
-   "deals_in_file": 2477,
-   "matched_list": 1167
+   "updated": "2026-12-12T02:44+02:00",
+   "items_in_file": 7820,
+   "deals_in_file": 2475,
+   "matched_list": 1165
   },
   "osherad_lod": {
    "updated": "2026-12-09T19:57+02:00",
@@ -24966,6 +24966,19 @@
    }
   },
   {
+   "barcode": "7290002210009",
+   "name": "חלבה וניל בלוק 500 גרם",
+   "unit": "500 גרם",
+   "brand": "עדן",
+   "category": "חלב",
+   "prices": {
+    "yeshchesed": {
+     "price": 12.9,
+     "deal": null
+    }
+   }
+  },
+  {
    "barcode": "7290016246018",
    "name": "חלבה מיקס פינוקיות20*10ג",
    "unit": "200 גרם",
@@ -25548,19 +25561,6 @@
   {
    "barcode": "194961000466",
    "name": "עוגיות מיני ספארי ש.חלב",
-   "unit": "160 גרם",
-   "brand": "שניידרס",
-   "category": "חלב",
-   "prices": {
-    "yeshchesed": {
-     "price": 16.9,
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "838948007177",
-   "name": "עוגיות מצופות שוקולד חלב",
    "unit": "160 גרם",
    "brand": "שניידרס",
    "category": "חלב",
@@ -29414,25 +29414,6 @@
    }
   },
   {
-   "barcode": "7290019779421",
-   "name": "סוכריות בריבוע חמוץ150ג",
-   "unit": "150 גרם",
-   "brand": "כללי",
-   "category": "סוכר",
-   "prices": {
-    "yeshchesed": {
-     "price": 10.9,
-     "deal": {
-      "price": 9.0,
-      "terms": "ישח 2ב18 סוכריות בריבוע 150 גרם",
-      "min_qty": 2,
-      "until": "2026-12-12",
-      "club_only": true
-     }
-    }
-   }
-  },
-  {
    "barcode": "7290113456310",
    "name": "סוכריות ג'לי בינס בט",
    "unit": "50",
@@ -30936,19 +30917,6 @@
    "prices": {
     "osherad_kiryat_ono": {
      "price": 16.9,
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7296073644910",
-   "name": "עגבניות מקולפות איטלקי 2",
-   "unit": "2.5 קילוגרם",
-   "brand": "DAVIA",
-   "category": "עגבניות",
-   "prices": {
-    "yeshchesed": {
-     "price": 19.9,
      "deal": null
     }
    }
@@ -34072,10 +34040,10 @@
     "yeshchesed": {
      "price": 44.9,
      "deal": {
-      "price": 27.9,
-      "terms": "ישח 27.90 ערכות שמן זית מוצק",
-      "min_qty": 1,
-      "until": "2026-12-12",
+      "price": 25.0,
+      "terms": "ישח 2ב50 ערכות שמן זית נוזלי / מוצק \"יש\"",
+      "min_qty": 2,
+      "until": "2027-01-01",
       "club_only": true
      }
     }
@@ -34091,10 +34059,10 @@
     "yeshchesed": {
      "price": 49.9,
      "deal": {
-      "price": 29.9,
-      "terms": "ישח 29.90 ערכות שמן זית נוזלי",
-      "min_qty": 1,
-      "until": "2026-12-12",
+      "price": 25.0,
+      "terms": "ישח 2ב50 ערכות שמן זית נוזלי / מוצק \"יש\"",
+      "min_qty": 2,
+      "until": "2027-01-01",
       "club_only": true
      }
     }
