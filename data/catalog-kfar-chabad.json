@@ -1,11 +1,11 @@
 {
- "collected": "2026-12-15",
- "updated_at": "2026-12-15T05:58+02:00",
+ "collected": "2026-12-16",
+ "updated_at": "2026-12-16T05:05+02:00",
  "stores": {
   "yeshchesed": {
-   "updated": "2026-12-15T05:58+02:00",
-   "items_in_file": 7839,
-   "deals_in_file": 1990,
+   "updated": "2026-12-16T05:05+02:00",
+   "items_in_file": 7844,
+   "deals_in_file": 2024,
    "matched_list": 1167
   },
   "osherad_lod": {
@@ -683,7 +683,13 @@
    "prices": {
     "yeshchesed": {
      "price": 4.9,
-     "deal": null
+     "deal": {
+      "price": 4.5,
+      "terms": "ישח 4ב18 פתיתים אפויים קוסקוס500ג",
+      "min_qty": 4,
+      "until": "2027-01-02",
+      "club_only": true
+     }
     },
     "osherad_lod": {
      "price": 4.9,
@@ -2916,37 +2922,6 @@
    }
   },
   {
-   "barcode": "7290000497044",
-   "name": "לחם ברמן אקטיב 750 גרם",
-   "unit": "750 גרם",
-   "brand": "י.את.א.ברמן בע\\\"מ",
-   "category": "לחם",
-   "prices": {
-    "yeshchesed": {
-     "price": 15.9,
-     "deal": null
-    },
-    "osherad_lod": {
-     "price": 15.9,
-     "deal": {
-      "price": 13.0,
-      "terms": "לחם אקטיב   ברמן  2 ב 26",
-      "min_qty": 2,
-      "until": "2027-01-02"
-     }
-    },
-    "osherad_kiryat_ono": {
-     "price": 15.9,
-     "deal": {
-      "price": 13.0,
-      "terms": "לחם אקטיב   ברמן  2 ב 26",
-      "min_qty": 2,
-      "until": "2027-01-02"
-     }
-    }
-   }
-  },
-  {
    "barcode": "7290000497426",
    "name": "לחם ברמן לעניין פלוס500ג",
    "unit": "500 גרם",
@@ -2964,6 +2939,43 @@
     "osherad_kiryat_ono": {
      "price": 14.5,
      "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290000497532",
+   "name": "לחם ברמן לענין 750 גרם",
+   "unit": "750 גרם",
+   "brand": "י.את.א.ברמן בע\\\"מ",
+   "category": "לחם",
+   "prices": {
+    "yeshchesed": {
+     "price": 14.5,
+     "deal": null
+    },
+    "osherad_lod": {
+     "price": 15.9,
+     "deal": {
+      "price": 13.0,
+      "terms": "לחם אקטיב   ברמן  2 ב 26",
+      "min_qty": 2,
+      "until": "2027-01-02"
+     },
+     "match": {
+      "by": "name",
+      "score": 0.681,
+      "name_in_store": "לחם אקטיב ברמן 750 ג",
+      "review": true
+     }
+    },
+    "osherad_kiryat_ono": {
+     "price": 15.9,
+     "deal": {
+      "price": 13.0,
+      "terms": "לחם אקטיב   ברמן  2 ב 26",
+      "min_qty": 2,
+      "until": "2027-01-02"
+     }
     }
    }
   },
@@ -4553,8 +4565,8 @@
     "yeshchesed": {
      "price": 13.9,
      "deal": {
-      "price": 12.5,
-      "terms": "ישח 2ב25 רוטב לפסטה 400 גרם ברילה",
+      "price": 12.0,
+      "terms": "ישח 2ב24 רוטב לפסטה 400 גרם ברילה",
       "min_qty": 2,
       "until": "2027-01-02",
       "club_only": true
@@ -7316,6 +7328,43 @@
     "osherad_kiryat_ono": {
      "price": 14.9,
      "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290019205937",
+   "name": "פסטרמה דק דק ברביקיו110ג",
+   "unit": "110 גרם",
+   "brand": "עוף טוב",
+   "category": "פסטה",
+   "prices": {
+    "yeshchesed": {
+     "price": 13.9,
+     "deal": null
+    },
+    "osherad_lod": {
+     "price": 14.9,
+     "deal": {
+      "price": 12.5,
+      "terms": "פסטרמה דק דק   זוגלובק  2 ב 25",
+      "min_qty": 2,
+      "until": "2027-01-02"
+     },
+     "match": {
+      "by": "name",
+      "score": 0.697,
+      "name_in_store": "פסטרמה ברביקיו דק דק",
+      "review": true
+     }
+    },
+    "osherad_kiryat_ono": {
+     "price": 13.9,
+     "deal": {
+      "price": 12.5,
+      "terms": "פסטרמה דק דק   זוגלובק  2 ב 25",
+      "min_qty": 2,
+      "until": "2027-01-02"
+     }
     }
    }
   },
@@ -15713,7 +15762,13 @@
    "prices": {
     "yeshchesed": {
      "price": 12.9,
-     "deal": null
+     "deal": {
+      "price": 10.0,
+      "terms": "ישח 2ב20 ספלייש סוכריות ממולאות",
+      "min_qty": 2,
+      "until": "2027-01-02",
+      "club_only": true
+     }
     },
     "osherad_lod": {
      "price": 19.9,
@@ -18743,33 +18798,6 @@
     "osherad_kiryat_ono": {
      "price": 31.9,
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290012227981",
-   "name": "פסטרמה ברביקיו דק דק",
-   "unit": "120 גרם",
-   "brand": "זוגלובק",
-   "category": "פסטה",
-   "prices": {
-    "osherad_lod": {
-     "price": 14.9,
-     "deal": {
-      "price": 12.5,
-      "terms": "פסטרמה דק דק   זוגלובק  2 ב 25",
-      "min_qty": 2,
-      "until": "2027-01-02"
-     }
-    },
-    "osherad_kiryat_ono": {
-     "price": 13.9,
-     "deal": {
-      "price": 12.5,
-      "terms": "פסטרמה דק דק   זוגלובק  2 ב 25",
-      "min_qty": 2,
-      "until": "2027-01-02"
-     }
     }
    }
   },
@@ -24226,7 +24254,7 @@
   },
   {
    "barcode": "7290011378776",
-   "name": "חטיפי חלבה פיסטוק 7*18 ג",
+   "name": "חטיפי חלבה פיסטוק 18*7 ג",
    "unit": "126 גרם",
    "brand": "רושדי תעשיות מזון",
    "category": "חלב",
@@ -24298,6 +24326,19 @@
    "prices": {
     "yeshchesed": {
      "price": 16.2,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290002210832",
+   "name": "חלבה וניל 80 גרם",
+   "unit": "80 גרם",
+   "brand": "עדן",
+   "category": "חלב",
+   "prices": {
+    "yeshchesed": {
+     "price": 2.9,
      "deal": null
     }
    }
@@ -26239,19 +26280,6 @@
    }
   },
   {
-   "barcode": "7290000497532",
-   "name": "לחם ברמן לענין 750 גרם",
-   "unit": "750 גרם",
-   "brand": "י.את.א.ברמן בע\\\"מ",
-   "category": "לחם",
-   "prices": {
-    "yeshchesed": {
-     "price": 14.5,
-     "deal": null
-    }
-   }
-  },
-  {
    "barcode": "7290000093031",
    "name": "לחם גבטה",
    "unit": "1 יחידות",
@@ -27251,19 +27279,6 @@
    "prices": {
     "yeshchesed": {
      "price": 8.9,
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "43427674003",
-   "name": "מלפפונים חמוצים גרקינס 6",
-   "unit": "670 גרם",
-   "brand": "כללי",
-   "category": "מלפפונים",
-   "prices": {
-    "yeshchesed": {
-     "price": 16.9,
      "deal": null
     }
    }
@@ -29948,8 +29963,8 @@
   },
   {
    "barcode": "7290001820216",
-   "name": "תחליף סוכר אריתריטול1קג",
-   "unit": "0.1 קילוגרם",
+   "name": "תחליף סוכר אריתריטול700ג",
+   "unit": "700 גרם",
    "brand": "מתבל תעשיות מזון",
    "category": "סוכר",
    "prices": {
@@ -30314,13 +30329,7 @@
    "prices": {
     "yeshchesed": {
      "price": 3.9,
-     "deal": {
-      "price": 2.5,
-      "terms": "ישח 4ב10 רסק עגבניות 22 בריקס 250",
-      "min_qty": 4,
-      "until": "2026-12-16",
-      "club_only": true
-     }
+     "deal": null
     }
    }
   },
@@ -31361,7 +31370,7 @@
   },
   {
    "barcode": "8076809512268",
-   "name": "פסטה ג'ירנדולה500ג ברילה",
+   "name": "פסטה גירנדולה500ג ברילה",
    "unit": "500 גרם",
    "brand": "ברילה גי.אי.אר פרטלי ס.פ",
    "category": "פסטה",
