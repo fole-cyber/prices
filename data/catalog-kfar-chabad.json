@@ -1,21 +1,21 @@
 {
  "collected": "2026-12-16",
- "updated_at": "2026-12-16T17:26+02:00",
+ "updated_at": "2026-12-16T20:15+02:00",
  "stores": {
   "osherad_lod": {
-   "updated": "2026-12-16T17:26+02:00",
+   "updated": "2026-12-16T20:15+02:00",
    "items_in_file": 5944,
    "deals_in_file": 3143,
    "matched_list": 962
   },
   "osherad_kiryat_ono": {
-   "updated": "2026-12-16T17:26+02:00",
+   "updated": "2026-12-16T20:15+02:00",
    "items_in_file": 5979,
    "deals_in_file": 2995,
    "matched_list": 958
   },
   "yeshchesed": {
-   "updated": "2026-12-16T17:26+02:00",
+   "updated": "2026-12-16T20:15+02:00",
    "items_in_file": 7844,
    "deals_in_file": 2024,
    "matched_list": 1167
