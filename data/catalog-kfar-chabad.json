@@ -1,23 +1,23 @@
 {
- "collected": "2026-12-16",
- "updated_at": "2026-12-16T20:15+02:00",
+ "collected": "2026-12-17",
+ "updated_at": "2026-12-17T16:33+02:00",
  "stores": {
   "osherad_lod": {
-   "updated": "2026-12-16T20:15+02:00",
-   "items_in_file": 5944,
-   "deals_in_file": 3143,
-   "matched_list": 962
+   "updated": "2026-12-17T16:33+02:00",
+   "items_in_file": 5941,
+   "deals_in_file": 3148,
+   "matched_list": 964
   },
   "osherad_kiryat_ono": {
-   "updated": "2026-12-16T20:15+02:00",
-   "items_in_file": 5979,
-   "deals_in_file": 2995,
-   "matched_list": 958
+   "updated": "2026-12-17T16:33+02:00",
+   "items_in_file": 5972,
+   "deals_in_file": 3004,
+   "matched_list": 957
   },
   "yeshchesed": {
-   "updated": "2026-12-16T20:15+02:00",
-   "items_in_file": 7844,
-   "deals_in_file": 2024,
+   "updated": "2026-12-17T16:33+02:00",
+   "items_in_file": 7842,
+   "deals_in_file": 2030,
    "matched_list": 1167
   }
  },
@@ -736,8 +736,13 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 8.2,
-     "deal": null
+     "price": 6.8,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.858,
+      "name_in_store": "פאנטה אורנג 1 ליטר"
+     }
     },
     "yeshchesed": {
      "price": 8.2,
@@ -758,7 +763,12 @@
     },
     "osherad_kiryat_ono": {
      "price": 8.2,
-     "deal": null
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.769,
+      "name_in_store": "פאנטה אורנג 1.5 ליטר"
+     }
     },
     "yeshchesed": {
      "price": 8.2,
@@ -1190,7 +1200,13 @@
     },
     "osherad_kiryat_ono": {
      "price": 14.4,
-     "deal": null
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.675,
+      "name_in_store": "חלב 3% תנובה 2 ליטר",
+      "review": true
+     }
     },
     "yeshchesed": {
      "price": 14.7,
@@ -1211,7 +1227,12 @@
     },
     "osherad_kiryat_ono": {
      "price": 14.4,
-     "deal": null
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.864,
+      "name_in_store": "חלב 3% טרה 2 ליטר"
+     }
     },
     "yeshchesed": {
      "price": 14.7,
@@ -1299,16 +1320,21 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 14.4,
-     "deal": null
-    },
-    "yeshchesed": {
-     "price": 9.2,
+     "price": 7.2,
      "deal": null,
      "match": {
       "by": "name",
-      "score": 0.659,
-      "name_in_store": "חלב וניל2% 1ליטר תנובה",
+      "score": 0.776,
+      "name_in_store": "חלב 3% תנובה 1 ליטר"
+     }
+    },
+    "yeshchesed": {
+     "price": 8.9,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.62,
+      "name_in_store": "חלב מלא 3.8% 1ליטר תנובה",
       "review": true
      }
     }
@@ -1327,15 +1353,21 @@
     },
     "osherad_kiryat_ono": {
      "price": 14.4,
-     "deal": null
-    },
-    "yeshchesed": {
-     "price": 14.7,
      "deal": null,
      "match": {
       "by": "name",
-      "score": 0.849,
-      "name_in_store": "חלב תנובה 3% שומן 2 ליטר"
+      "score": 1.0,
+      "name_in_store": "חלב 3% תנובה 2 ליטר"
+     }
+    },
+    "yeshchesed": {
+     "price": 9.2,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.659,
+      "name_in_store": "חלב וניל2% 1ליטר תנובה",
+      "review": true
      }
     }
    }
@@ -1965,20 +1997,15 @@
    }
   },
   {
-   "barcode": "7290110550820",
-   "name": "שוקולד חלב מעולה מקו",
-   "unit": "100 גרם",
-   "brand": "עלית",
+   "barcode": "7290020449009",
+   "name": "שוקולד חלב מעולה קרם",
+   "unit": "90 גרם",
+   "brand": "מקס ברנר",
    "category": "חלב",
    "prices": {
     "osherad_lod": {
-     "price": 13.9,
-     "deal": {
-      "price": 12.0,
-      "terms": "טבלאות שוקולד  ספלנדיד  2 ב 24",
-      "min_qty": 2,
-      "until": "2027-01-02"
-     }
+     "price": 12.9,
+     "deal": null
     },
     "osherad_kiryat_ono": {
      "price": 19.9,
@@ -2003,37 +2030,6 @@
    }
   },
   {
-   "barcode": "7290020449009",
-   "name": "שוקולד חלב מעולה קרם",
-   "unit": "90 גרם",
-   "brand": "מקס ברנר",
-   "category": "חלב",
-   "prices": {
-    "osherad_lod": {
-     "price": 12.9,
-     "deal": null
-    },
-    "osherad_kiryat_ono": {
-     "price": 13.9,
-     "deal": {
-      "price": 12.0,
-      "terms": "טבלאות שוקולד  ספלנדיד  2 ב 24",
-      "min_qty": 2,
-      "until": "2027-01-02"
-     },
-     "match": {
-      "by": "name",
-      "score": 0.72,
-      "name_in_store": "שוקולד חלב מעולה מקו"
-     }
-    },
-    "yeshchesed": {
-     "price": 12.9,
-     "deal": null
-    }
-   }
-  },
-  {
    "barcode": "7290000170053",
    "name": "שוקולד פרה חלב 100 ג",
    "unit": "100 גרם",
@@ -2050,17 +2046,23 @@
      }
     },
     "osherad_kiryat_ono": {
-     "price": 14.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.749,
-      "name_in_store": "שוקולד ג'נב חלב 100"
+     "price": 8.5,
+     "deal": {
+      "price": 6.67,
+      "terms": "מגוון טבלאות שוקולד  פרה  3 ב 20",
+      "min_qty": 3,
+      "until": "2027-01-02"
      }
     },
     "yeshchesed": {
-     "price": 17.9,
-     "deal": null
+     "price": 8.5,
+     "deal": {
+      "price": 6.67,
+      "terms": "ישח 3ב20 שוקולד פרה 85-100 גרם",
+      "min_qty": 3,
+      "until": "2027-01-02",
+      "club_only": true
+     }
     }
    }
   },
@@ -2076,18 +2078,8 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 8.5,
-     "deal": {
-      "price": 6.67,
-      "terms": "מגוון טבלאות שוקולד  פרה  3 ב 20",
-      "min_qty": 3,
-      "until": "2027-01-02"
-     },
-     "match": {
-      "by": "name",
-      "score": 0.78,
-      "name_in_store": "שוקולד פרה חלב 100 ג"
-     }
+     "price": 26.9,
+     "deal": null
     },
     "yeshchesed": {
      "price": 8.5,
@@ -2097,6 +2089,12 @@
       "min_qty": 3,
       "until": "2027-01-02",
       "club_only": true
+     },
+     "match": {
+      "by": "name",
+      "score": 0.559,
+      "name_in_store": "שוקולד חלב+פצפצי אורז100",
+      "review": true
      }
     }
    }
@@ -2205,8 +2203,8 @@
      "deal": null,
      "match": {
       "by": "name",
-      "score": 0.616,
-      "name_in_store": "שוקולד לבן קרם חלב",
+      "score": 0.689,
+      "name_in_store": "שוקולד חלב קרם חלב",
       "review": true
      }
     }
@@ -2984,7 +2982,13 @@
     },
     "yeshchesed": {
      "price": 17.9,
-     "deal": null
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.56,
+      "name_in_store": "לחם כוסמין וחיטה מלאה750",
+      "review": true
+     }
     }
    }
   },
@@ -3005,13 +3009,12 @@
      }
     },
     "osherad_kiryat_ono": {
-     "price": 16.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.663,
-      "name_in_store": "לחם כוסמין מלא כפרי",
-      "review": true
+     "price": 17.9,
+     "deal": {
+      "price": 15.0,
+      "terms": "מגוון לחמי כוסמין  ד ר מרק  2 ב 30",
+      "min_qty": 2,
+      "until": "2027-01-02"
      }
     },
     "yeshchesed": {
@@ -3042,18 +3045,18 @@
    }
   },
   {
-   "barcode": "7290017947891",
+   "barcode": "7290016867008",
    "name": "לחם כוסמין וחיטה מלא",
    "unit": "750 גרם",
-   "brand": "מאפית אנגל",
+   "brand": "המאפה של דר מרק",
    "category": "לחם",
    "prices": {
     "osherad_lod": {
-     "price": 16.9,
+     "price": 17.9,
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 16.9,
+     "price": 17.9,
      "deal": null
     },
     "yeshchesed": {
@@ -3069,25 +3072,19 @@
    }
   },
   {
-   "barcode": "7290016867008",
+   "barcode": "7290017947891",
    "name": "לחם כוסמין וחיטה מלא",
    "unit": "750 גרם",
-   "brand": "המאפה של דר מרק",
+   "brand": "מאפית אנגל",
    "category": "לחם",
    "prices": {
     "osherad_lod": {
-     "price": 17.9,
+     "price": 16.9,
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 14.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.608,
-      "name_in_store": "לחם קמח מלא כוסמין E",
-      "review": true
-     }
+     "price": 16.9,
+     "deal": null
     },
     "yeshchesed": {
      "price": 13.9,
@@ -3839,13 +3836,12 @@
      }
     },
     "osherad_kiryat_ono": {
-     "price": 9.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.553,
-      "name_in_store": "סוכר דמררה דורומי  1",
-      "review": true
+     "price": 12.5,
+     "deal": {
+      "price": 11.0,
+      "terms": "סוכר דמררה  סוגת  2 ב 22",
+      "min_qty": 2,
+      "until": "2027-01-02"
      }
     },
     "yeshchesed": {
@@ -3935,44 +3931,6 @@
    }
   },
   {
-   "barcode": "7290003643370",
-   "name": "סוכר סוגת 1 ק\"ג כשל\"",
-   "unit": "1",
-   "brand": "סוגת",
-   "category": "סוכר",
-   "prices": {
-    "osherad_lod": {
-     "price": 4.9,
-     "deal": null
-    },
-    "osherad_kiryat_ono": {
-     "price": 12.5,
-     "deal": {
-      "price": 11.0,
-      "terms": "סוכר דמררה  סוגת  2 ב 22",
-      "min_qty": 2,
-      "until": "2027-01-02"
-     },
-     "match": {
-      "by": "name",
-      "score": 0.638,
-      "name_in_store": "סוכר דמררה סוגת 1 ק\"",
-      "review": true
-     }
-    },
-    "yeshchesed": {
-     "price": 11.9,
-     "deal": {
-      "price": 11.0,
-      "terms": "ישח 2ב22 סוכר דמררה בצנצנת1ק סוגת",
-      "min_qty": 2,
-      "until": "2027-01-02",
-      "club_only": true
-     }
-    }
-   }
-  },
-  {
    "barcode": "7290119371419",
    "name": "סוכריות  ג'לי ברכות",
    "unit": "500 גרם",
@@ -3998,8 +3956,8 @@
      },
      "match": {
       "by": "name",
-      "score": 0.619,
-      "name_in_store": "סוכריות ג'לי אוכמניו",
+      "score": 0.589,
+      "name_in_store": "סוכריות ג'לי בטעמי פ",
       "review": true
      }
     },
@@ -4453,7 +4411,7 @@
      "deal": {
       "price": 7.9,
       "terms": "יש/ חסד 7.90  עגבניות קניה מעל100",
-      "min_qty": 0.01,
+      "min_qty": 0.1,
       "until": "2026-12-22",
       "club_only": true
      },
@@ -4551,14 +4509,8 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 11.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.693,
-      "name_in_store": "עגבניות שרי מיוחדים",
-      "review": true
-     }
+     "price": 21.9,
+     "deal": null
     },
     "yeshchesed": {
      "price": 9.9,
@@ -4583,12 +4535,12 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 21.9,
+     "price": 11.9,
      "deal": null,
      "match": {
       "by": "name",
-      "score": 0.693,
-      "name_in_store": "עגבניות שרי",
+      "score": 0.574,
+      "name_in_store": "עגבניות שרי מיוחדים",
       "review": true
      }
     },
@@ -4641,19 +4593,29 @@
    }
   },
   {
-   "barcode": "7290009004793",
-   "name": "עגבניות שרי לובלו מש",
-   "unit": "1",
+   "barcode": "7290019600060",
+   "name": "עגבניות שרי לובלו צי",
+   "unit": "900 גרם",
    "brand": "אראל תוצרת חקלאית בע",
    "category": "עגבניות",
    "prices": {
     "osherad_lod": {
-     "price": 20.9,
-     "deal": null
+     "price": 21.9,
+     "deal": {
+      "price": 15.0,
+      "terms": "מארז עגבניות שרי צימן 900 גרם 2 ב 30-",
+      "min_qty": 2,
+      "until": "2026-12-19"
+     }
     },
     "osherad_kiryat_ono": {
-     "price": 21.9,
-     "deal": null
+     "price": 20.9,
+     "deal": {
+      "price": 15.0,
+      "terms": "מארז עגבניות שרי צימן 900 גרם 2 ב 30-",
+      "min_qty": 2,
+      "until": "2026-12-19"
+     }
     },
     "yeshchesed": {
      "price": 15.9,
@@ -4938,7 +4900,7 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 14.9,
+     "price": 19.9,
      "deal": null
     },
     "yeshchesed": {
@@ -5190,7 +5152,7 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 14.9,
+     "price": 22.9,
      "deal": null
     },
     "yeshchesed": {
@@ -5269,33 +5231,6 @@
    }
   },
   {
-   "barcode": "7290000632599",
-   "name": "ירכיים עוף קפוא עטרה",
-   "unit": "ק\"ג (שקיל)",
-   "brand": "עטרה",
-   "category": "עוף",
-   "prices": {
-    "osherad_lod": {
-     "price": 34.9,
-     "deal": null
-    },
-    "osherad_kiryat_ono": {
-     "price": 34.9,
-     "deal": null
-    },
-    "yeshchesed": {
-     "price": 41.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.676,
-      "name_in_store": "ירכיים עוף \"יש\" קפוא",
-      "review": true
-     }
-    }
-   }
-  },
-  {
    "barcode": "7290002505037",
    "name": "ירכיים עוף קפוא קהיל",
    "unit": "ק\"ג (שקיל)",
@@ -5360,6 +5295,12 @@
       "terms": "כבד עוף טרי  עוף הכפר/פרימה  2 ב 25",
       "min_qty": 1.85,
       "until": "2026-12-21"
+     },
+     "match": {
+      "by": "name",
+      "score": 0.635,
+      "name_in_store": "כבד עוף טרי עוף הכפר",
+      "review": true
      }
     },
     "yeshchesed": {
@@ -6202,8 +6143,14 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 74.9,
-     "deal": null
+     "price": 59.9,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.668,
+      "name_in_store": "סטייק פרגית עוף טרי",
+      "review": true
+     }
     },
     "yeshchesed": {
      "price": 74.9,
@@ -6499,7 +6446,7 @@
    }
   },
   {
-   "barcode": "7290002731818",
+   "barcode": "7290002044956",
    "name": "שוקיים עוף טרי \"בוטי",
    "unit": "ק\"ג (שקיל)",
    "brand": "נטו",
@@ -6510,8 +6457,19 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 49.9,
-     "deal": null
+     "price": 28.9,
+     "deal": {
+      "price": 25.0,
+      "terms": "שוקיים עוף טרי  הכפר  2 ב 50",
+      "min_qty": 1.85,
+      "until": "2026-12-21"
+     },
+     "match": {
+      "by": "name",
+      "score": 0.713,
+      "name_in_store": "שוקיים עוף טרי עוף ה",
+      "review": true
+     }
     },
     "yeshchesed": {
      "price": 51.9,
@@ -6680,14 +6638,14 @@
    }
   },
   {
-   "barcode": "7290002731849",
+   "barcode": "7290002131595",
    "name": "שניצל עוף טרי \"בוטיק",
    "unit": "ק\"ג (שקיל)",
    "brand": "עוף עוז",
    "category": "עוף",
    "prices": {
     "osherad_lod": {
-     "price": 59.9,
+     "price": 49.9,
      "deal": null
     },
     "osherad_kiryat_ono": {
@@ -6781,8 +6739,13 @@
      }
     },
     "osherad_kiryat_ono": {
-     "price": 34.9,
-     "deal": null
+     "price": 44.9,
+     "deal": {
+      "price": 40.0,
+      "terms": "שניצל עוף טרי  פרימה  2 ב 80",
+      "min_qty": 1.85,
+      "until": "2026-12-21"
+     }
     },
     "yeshchesed": {
      "price": 45.9,
@@ -6808,33 +6771,6 @@
       "by": "name",
       "score": 0.68,
       "name_in_store": "שניצל עוף פרמיום טרי",
-      "review": true
-     }
-    },
-    "yeshchesed": {
-     "price": 49.9,
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290002505068",
-   "name": "שניצל עוף פרוס קפוא",
-   "unit": "ק\"ג (שקיל)",
-   "brand": "קהילות",
-   "category": "עוף",
-   "prices": {
-    "osherad_lod": {
-     "price": 49.9,
-     "deal": null
-    },
-    "osherad_kiryat_ono": {
-     "price": 39.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.709,
-      "name_in_store": "שניצל עוף קפוא פרימה",
       "review": true
      }
     },
@@ -6965,13 +6901,7 @@
     },
     "osherad_kiryat_ono": {
      "price": 39.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.647,
-      "name_in_store": "פילה עוף קפוא פרימה",
-      "review": true
-     }
+     "deal": null
     },
     "yeshchesed": {
      "price": 39.9,
@@ -7046,33 +6976,6 @@
       "name_in_store": "גריל עוף בשקית 80 גרם",
       "review": true
      }
-    }
-   }
-  },
-  {
-   "barcode": "7290019205739",
-   "name": "מארז פסטרמה ברביקיו/",
-   "unit": "600 גרם",
-   "brand": "עוף טוב",
-   "category": "פסטה",
-   "prices": {
-    "osherad_lod": {
-     "price": 26.9,
-     "deal": null
-    },
-    "osherad_kiryat_ono": {
-     "price": 14.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.629,
-      "name_in_store": "פסטרמה דק דק ברביקיו",
-      "review": true
-     }
-    },
-    "yeshchesed": {
-     "price": 13.9,
-     "deal": null
     }
    }
   },
@@ -7537,6 +7440,27 @@
     },
     "yeshchesed": {
      "price": 23.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290019205937",
+   "name": "פסטרמה דק דק ברביקיו",
+   "unit": "110 גרם",
+   "brand": "עוף טוב",
+   "category": "פסטה",
+   "prices": {
+    "osherad_lod": {
+     "price": 14.9,
+     "deal": null
+    },
+    "osherad_kiryat_ono": {
+     "price": 14.9,
+     "deal": null
+    },
+    "yeshchesed": {
+     "price": 13.9,
      "deal": null
     }
    }
@@ -8471,7 +8395,7 @@
    }
   },
   {
-   "barcode": "7290019568209",
+   "barcode": "7290016106657",
    "name": "טונה בשמן טעמן 4*140",
    "unit": "560 גרם",
    "brand": "דיאמוד פוד פרודקט סי",
@@ -8514,7 +8438,7 @@
    }
   },
   {
-   "barcode": "7290016106657",
+   "barcode": "7290019568209",
    "name": "טונה בשמן טעמן 4*140",
    "unit": "560 גרם",
    "brand": "דיאמוד פוד פרודקט סי",
@@ -8737,17 +8661,16 @@
       "price": 10.9,
       "terms": "(רביעיית טונה בשמן  תומר  10.90 מ (3לוד",
       "min_qty": 1,
-      "until": "2027-01-02"
+      "until": "2026-12-19"
      }
     },
     "osherad_kiryat_ono": {
-     "price": 29.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.649,
-      "name_in_store": "נתחי טונה בשמן צמחי",
-      "review": true
+     "price": 14.9,
+     "deal": {
+      "price": 13.0,
+      "terms": "רביעיית טונה בשמן  תומר  2 ב 26",
+      "min_qty": 2,
+      "until": "2026-12-19"
      }
     },
     "yeshchesed": {
@@ -8826,38 +8749,6 @@
     },
     "yeshchesed": {
      "price": 10.9,
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290017142203",
-   "name": "פילה טונה בשמן זית מ",
-   "unit": "120 גרם",
-   "brand": "יוניקורד ח.צ בע\"מ",
-   "category": "שמן",
-   "prices": {
-    "osherad_lod": {
-     "price": 14.9,
-     "deal": {
-      "price": 12.5,
-      "terms": "פילה טונה  עץ הזית  2 ב 25",
-      "min_qty": 2,
-      "until": "2027-01-02"
-     }
-    },
-    "osherad_kiryat_ono": {
-     "price": 29.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.637,
-      "name_in_store": "טונה בשמן זית פילטונ",
-      "review": true
-     }
-    },
-    "yeshchesed": {
-     "price": 29.9,
      "deal": null
     }
    }
@@ -8985,12 +8876,12 @@
      }
     },
     "yeshchesed": {
-     "price": 35.9,
+     "price": 27.9,
      "deal": null,
      "match": {
       "by": "name",
-      "score": 0.743,
-      "name_in_store": "שמן זית כתית מעולה 500 מ"
+      "score": 0.831,
+      "name_in_store": "שמן זית כתית מעולה כשלפ"
      }
     }
    }
@@ -9018,32 +8909,6 @@
       "score": 0.552,
       "name_in_store": "שמן זית למאור 1 ליטר",
       "review": true
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290002407348",
-   "name": "שמן זית כתית מעולה ג",
-   "unit": "750",
-   "brand": "גהשאן",
-   "category": "שמן",
-   "prices": {
-    "osherad_lod": {
-     "price": 29.9,
-     "deal": null
-    },
-    "osherad_kiryat_ono": {
-     "price": 26.9,
-     "deal": null
-    },
-    "yeshchesed": {
-     "price": 27.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.735,
-      "name_in_store": "שמן זית כתית מעולה כשלפ"
      }
     }
    }
@@ -9172,8 +9037,14 @@
      }
     },
     "osherad_kiryat_ono": {
-     "price": 8.9,
-     "deal": null
+     "price": 9.9,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.655,
+      "name_in_store": "שמן קנולה מילומור 1",
+      "review": true
+     }
     },
     "yeshchesed": {
      "price": 7.9,
@@ -9210,12 +9081,12 @@
      }
     },
     "osherad_kiryat_ono": {
-     "price": 9.9,
+     "price": 8.9,
      "deal": null,
      "match": {
       "by": "name",
-      "score": 0.628,
-      "name_in_store": "שמן קנולה מילומור 1",
+      "score": 0.567,
+      "name_in_store": "שמן קנולה אינדירה 1",
       "review": true
      }
     },
@@ -9416,7 +9287,13 @@
     },
     "yeshchesed": {
      "price": 12.9,
-     "deal": null
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.567,
+      "name_in_store": "תחליב פינוק+שמן מרוקא700",
+      "review": true
+     }
     }
    }
   },
@@ -9479,9 +9356,9 @@
    }
   },
   {
-   "barcode": "7290009002980",
+   "barcode": "7290018825013",
    "name": "תפוח אדמה אדום",
-   "unit": "5",
+   "unit": "0 יחידות",
    "brand": "אראל תוצרת חקלאית בע",
    "category": "תפוחי אדמה",
    "prices": {
@@ -9862,6 +9739,28 @@
    }
   },
   {
+   "barcode": "877520330814",
+   "name": "יין אור הגנוז הר סינ",
+   "unit": "750",
+   "brand": "חבל יתיר",
+   "category": "אורז",
+   "prices": {
+    "osherad_lod": {
+     "price": 99.9,
+     "deal": null
+    },
+    "osherad_kiryat_ono": {
+     "price": 99.9,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 1.0,
+      "name_in_store": "יין אור הגנוז הר סינ"
+     }
+    }
+   }
+  },
+  {
    "barcode": "7290013303608",
    "name": "יין אור הגנוז הר סינ",
    "unit": "750",
@@ -9892,28 +9791,6 @@
     "osherad_kiryat_ono": {
      "price": 99.9,
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "877520330814",
-   "name": "יין אור הגנוז הר סינ",
-   "unit": "750",
-   "brand": "חבל יתיר",
-   "category": "אורז",
-   "prices": {
-    "osherad_lod": {
-     "price": 99.9,
-     "deal": null
-    },
-    "osherad_kiryat_ono": {
-     "price": 99.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 1.0,
-      "name_in_store": "יין אור הגנוז הר סינ"
-     }
     }
    }
   },
@@ -10591,7 +10468,7 @@
    }
   },
   {
-   "barcode": "38000138416",
+   "barcode": "38000232183",
    "name": "פרינגלס אורגינל 149",
    "unit": "149 גרם",
    "brand": "פרינגלס",
@@ -10618,7 +10495,7 @@
    }
   },
   {
-   "barcode": "38000232183",
+   "barcode": "38000138416",
    "name": "פרינגלס אורגינל 149",
    "unit": "149 גרם",
    "brand": "פרינגלס",
@@ -11231,33 +11108,6 @@
    }
   },
   {
-   "barcode": "7290111347252",
-   "name": "חיתולי האגיס אקסטרא",
-   "unit": "27 יחידות",
-   "brand": "חוגלה קימברלי",
-   "category": "חיתולים",
-   "prices": {
-    "osherad_lod": {
-     "price": 46.9,
-     "deal": {
-      "price": 37.5,
-      "terms": "חיתולי אקסטרה קר  האגיס  2 ב 75",
-      "min_qty": 2,
-      "until": "2026-12-19"
-     }
-    },
-    "osherad_kiryat_ono": {
-     "price": 46.9,
-     "deal": {
-      "price": 37.5,
-      "terms": "חיתולי אקסטרה קר  האגיס  2 ב 75",
-      "min_qty": 2,
-      "until": "2026-12-19"
-     }
-    }
-   }
-  },
-  {
    "barcode": "7290000205762",
    "name": "חיתולי האגיס אקסטרא",
    "unit": "40 יחידות",
@@ -11342,6 +11192,33 @@
    "barcode": "7290111344503",
    "name": "חיתולי האגיס אקסטרא",
    "unit": "32 יחידות",
+   "brand": "חוגלה קימברלי",
+   "category": "חיתולים",
+   "prices": {
+    "osherad_lod": {
+     "price": 46.9,
+     "deal": {
+      "price": 37.5,
+      "terms": "חיתולי אקסטרה קר  האגיס  2 ב 75",
+      "min_qty": 2,
+      "until": "2026-12-19"
+     }
+    },
+    "osherad_kiryat_ono": {
+     "price": 46.9,
+     "deal": {
+      "price": 37.5,
+      "terms": "חיתולי אקסטרה קר  האגיס  2 ב 75",
+      "min_qty": 2,
+      "until": "2026-12-19"
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290111347252",
+   "name": "חיתולי האגיס אקסטרא",
+   "unit": "27 יחידות",
    "brand": "חוגלה קימברלי",
    "category": "חיתולים",
    "prices": {
@@ -11657,6 +11534,33 @@
    }
   },
   {
+   "barcode": "8006530259217",
+   "name": "חיתולי פמפרס פרימיום",
+   "unit": "20 יחידות",
+   "brand": "פרוקטר & גמבל",
+   "category": "חיתולים",
+   "prices": {
+    "osherad_lod": {
+     "price": 34.5,
+     "deal": {
+      "price": 21.9,
+      "terms": "חיתולי פרימיום  פמפרס  21.9 מוג 2",
+      "min_qty": 1,
+      "until": "2027-01-02"
+     }
+    },
+    "osherad_kiryat_ono": {
+     "price": 34.5,
+     "deal": {
+      "price": 21.9,
+      "terms": "חיתולי פרימיום  פמפרס  21.9 מוג 2",
+      "min_qty": 1,
+      "until": "2027-01-02"
+     }
+    }
+   }
+  },
+  {
    "barcode": "8700216891011",
    "name": "חיתולי פמפרס פרימיום",
    "unit": "22 יחידות",
@@ -11714,33 +11618,6 @@
    "barcode": "8700216891080",
    "name": "חיתולי פמפרס פרימיום",
    "unit": "44 יחידות",
-   "brand": "פרוקטר & גמבל",
-   "category": "חיתולים",
-   "prices": {
-    "osherad_lod": {
-     "price": 34.5,
-     "deal": {
-      "price": 21.9,
-      "terms": "חיתולי פרימיום  פמפרס  21.9 מוג 2",
-      "min_qty": 1,
-      "until": "2027-01-02"
-     }
-    },
-    "osherad_kiryat_ono": {
-     "price": 34.5,
-     "deal": {
-      "price": 21.9,
-      "terms": "חיתולי פרימיום  פמפרס  21.9 מוג 2",
-      "min_qty": 1,
-      "until": "2027-01-02"
-     }
-    }
-   }
-  },
-  {
-   "barcode": "8006530259217",
-   "name": "חיתולי פמפרס פרימיום",
-   "unit": "20 יחידות",
    "brand": "פרוקטר & גמבל",
    "category": "חיתולים",
    "prices": {
@@ -11941,14 +11818,14 @@
    }
   },
   {
-   "barcode": "7290110327590",
+   "barcode": "7290116932071",
    "name": "אבקת חלבון בטעם וניל",
-   "unit": "2",
+   "unit": "748 גרם",
    "brand": "בעמק טכנולוגיות",
    "category": "חלב",
    "prices": {
     "osherad_lod": {
-     "price": 199.9,
+     "price": 109.9,
      "deal": null
     },
     "osherad_kiryat_ono": {
@@ -11968,19 +11845,24 @@
    }
   },
   {
-   "barcode": "7290116932071",
+   "barcode": "7290110327590",
    "name": "אבקת חלבון בטעם וניל",
-   "unit": "748 גרם",
+   "unit": "2",
    "brand": "בעמק טכנולוגיות",
    "category": "חלב",
    "prices": {
     "osherad_lod": {
-     "price": 109.9,
+     "price": 199.9,
      "deal": null
     },
     "osherad_kiryat_ono": {
      "price": 109.9,
-     "deal": null
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 1.0,
+      "name_in_store": "אבקת חלבון בטעם וניל"
+     }
     }
    }
   },
@@ -12212,28 +12094,6 @@
    }
   },
   {
-   "barcode": "7290004131074",
-   "name": "חלב 3% תנובה 1 ליטר",
-   "unit": "1",
-   "brand": "תנובה מרכז שיתופי לש",
-   "category": "חלב",
-   "prices": {
-    "osherad_kiryat_ono": {
-     "price": 7.2,
-     "deal": null
-    },
-    "yeshchesed": {
-     "price": 8.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.769,
-      "name_in_store": "חלב מלא 3.8% 1ליטר תנובה"
-     }
-    }
-   }
-  },
-  {
    "barcode": "7290000056845",
    "name": "חלב 3% תנובה 1.5 ליט",
    "unit": "1.5",
@@ -12379,13 +12239,13 @@
      }
     },
     "yeshchesed": {
-     "price": 75.0,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.684,
-      "name_in_store": "מטבעות שוקולד חלב שקיל",
-      "review": true
+     "price": 4.9,
+     "deal": {
+      "price": 4.0,
+      "terms": "ישח 3ב12 מטבעות שוקולד 36 גרם",
+      "min_qty": 3,
+      "until": "2027-01-02",
+      "club_only": true
      }
     }
    }
@@ -12407,18 +12267,12 @@
      }
     },
     "yeshchesed": {
-     "price": 4.9,
-     "deal": {
-      "price": 4.0,
-      "terms": "ישח 3ב12 מטבעות שוקולד 36 גרם",
-      "min_qty": 3,
-      "until": "2027-01-02",
-      "club_only": true
-     },
+     "price": 75.0,
+     "deal": null,
      "match": {
       "by": "name",
-      "score": 0.624,
-      "name_in_store": "מטבעות שוקולד חלב 36 גרם",
+      "score": 0.684,
+      "name_in_store": "מטבעות שוקולד חלב שקיל",
       "review": true
      }
     }
@@ -12627,6 +12481,50 @@
    }
   },
   {
+   "barcode": "710069661004",
+   "name": "שוקולד ג'נב חלב 100",
+   "unit": "100",
+   "brand": "שוקולאט ברנראיין",
+   "category": "חלב",
+   "prices": {
+    "osherad_kiryat_ono": {
+     "price": 14.9,
+     "deal": null
+    },
+    "yeshchesed": {
+     "price": 17.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290110550820",
+   "name": "שוקולד חלב מעולה מקו",
+   "unit": "100 גרם",
+   "brand": "עלית",
+   "category": "חלב",
+   "prices": {
+    "osherad_lod": {
+     "price": 13.9,
+     "deal": {
+      "price": 12.0,
+      "terms": "טבלאות שוקולד  ספלנדיד  2 ב 24",
+      "min_qty": 2,
+      "until": "2027-01-02"
+     }
+    },
+    "osherad_kiryat_ono": {
+     "price": 13.9,
+     "deal": {
+      "price": 12.0,
+      "terms": "טבלאות שוקולד  ספלנדיד  2 ב 24",
+      "min_qty": 2,
+      "until": "2027-01-02"
+     }
+    }
+   }
+  },
+  {
    "barcode": "7290020449016",
    "name": "שוקולד חלב מעולה קרם",
    "unit": "90 גרם",
@@ -12639,7 +12537,13 @@
     },
     "yeshchesed": {
      "price": 12.9,
-     "deal": null
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.555,
+      "name_in_store": "שוקולד חלב קרם אגוזים 90",
+      "review": true
+     }
     }
    }
   },
@@ -12660,13 +12564,12 @@
      }
     },
     "osherad_kiryat_ono": {
-     "price": 26.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.58,
-      "name_in_store": "שוקולד פרה חלב 4*100",
-      "review": true
+     "price": 8.5,
+     "deal": {
+      "price": 6.67,
+      "terms": "מגוון טבלאות שוקולד  פרה  3 ב 20",
+      "min_qty": 3,
+      "until": "2027-01-02"
      }
     }
    }
@@ -12945,7 +12848,7 @@
       "price": 10.9,
       "terms": "(רביעיית טונה בשמן  תומר  10.90 מ (3לוד",
       "min_qty": 1,
-      "until": "2027-01-02"
+      "until": "2026-12-19"
      }
     },
     "osherad_kiryat_ono": {
@@ -12954,7 +12857,7 @@
       "price": 13.0,
       "terms": "רביעיית טונה בשמן  תומר  2 ב 26",
       "min_qty": 2,
-      "until": "2027-01-02"
+      "until": "2026-12-19"
      }
     }
    }
@@ -13154,7 +13057,7 @@
    "category": "יוגורט",
    "prices": {
     "osherad_lod": {
-     "price": 7.9,
+     "price": 4.9,
      "deal": null
     },
     "osherad_kiryat_ono": {
@@ -13188,7 +13091,7 @@
    "category": "יוגורט",
    "prices": {
     "osherad_lod": {
-     "price": 7.9,
+     "price": 4.9,
      "deal": null
     },
     "osherad_kiryat_ono": {
@@ -13242,7 +13145,12 @@
     },
     "osherad_kiryat_ono": {
      "price": 19.9,
-     "deal": null
+     "deal": {
+      "price": 11.0,
+      "terms": "יוגורט יווני צזיקי  מחלבת גד  2 ב 22",
+      "min_qty": 2,
+      "until": "2027-01-02"
+     }
     }
    }
   },
@@ -13684,23 +13592,6 @@
     },
     "osherad_kiryat_ono": {
      "price": 15.9,
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290016867008",
-   "name": "לחם כוסמין וחיטה מלא",
-   "unit": "750",
-   "brand": "המאפה של דר מרק",
-   "category": "לחם",
-   "prices": {
-    "osherad_kiryat_ono": {
-     "price": 17.9,
-     "deal": null
-    },
-    "yeshchesed": {
-     "price": 17.9,
      "deal": null
     }
    }
@@ -14171,7 +14062,7 @@
       "price": 14.0,
       "terms": "מגבונים לחים  קשת  2 ב 28",
       "min_qty": 2,
-      "until": "2026-12-31"
+      "until": "2026-12-19"
      }
     },
     "osherad_kiryat_ono": {
@@ -14180,7 +14071,7 @@
       "price": 14.0,
       "terms": "מגבונים לחים  קשת  2 ב 28",
       "min_qty": 2,
-      "until": "2026-12-31"
+      "until": "2026-12-19"
      }
     }
    }
@@ -14668,6 +14559,35 @@
    }
   },
   {
+   "barcode": "7290003643370",
+   "name": "סוכר סוגת 1 ק\"ג כשל\"",
+   "unit": "1",
+   "brand": "סוגת",
+   "category": "סוכר",
+   "prices": {
+    "osherad_lod": {
+     "price": 4.9,
+     "deal": null
+    },
+    "yeshchesed": {
+     "price": 11.9,
+     "deal": {
+      "price": 11.0,
+      "terms": "ישח 2ב22 סוכר דמררה בצנצנת1ק סוגת",
+      "min_qty": 2,
+      "until": "2027-01-02",
+      "club_only": true
+     },
+     "match": {
+      "by": "name",
+      "score": 0.555,
+      "name_in_store": "סוכר דמררה בצנצנת1ק סוגת",
+      "review": true
+     }
+    }
+   }
+  },
+  {
    "barcode": "811146032479",
    "name": "סוכריות אודלס קראנצ'",
    "unit": "120 גרם",
@@ -14784,40 +14704,6 @@
    }
   },
   {
-   "barcode": "70970475337",
-   "name": "סוכריות ג'לי בטעמי פ",
-   "unit": "120",
-   "brand": "גאסט בורן",
-   "category": "סוכר",
-   "prices": {
-    "osherad_kiryat_ono": {
-     "price": 10.9,
-     "deal": {
-      "price": 6.0,
-      "terms": "מגוון סוכרות   מייק אנד אייק  3 ב 18",
-      "min_qty": 3,
-      "until": "2027-01-02"
-     }
-    },
-    "yeshchesed": {
-     "price": 19.9,
-     "deal": {
-      "price": 15.0,
-      "terms": "ישח 2ב30 סוכריות בטעמי פירות 250 גרם",
-      "min_qty": 2,
-      "until": "2027-01-02",
-      "club_only": true
-     },
-     "match": {
-      "by": "name",
-      "score": 0.555,
-      "name_in_store": "סוכריות בטעמי פירות250ג",
-      "review": true
-     }
-    }
-   }
-  },
-  {
    "barcode": "70970475351",
    "name": "סוכריות ג'לי טרופי מ",
    "unit": "120 גרם",
@@ -14835,6 +14721,12 @@
       "terms": "מגוון סוכרות   מייק אנד אייק  3 ב 18",
       "min_qty": 3,
       "until": "2027-01-02"
+     },
+     "match": {
+      "by": "name",
+      "score": 0.6,
+      "name_in_store": "סוכריות ג'לי אוכמניו",
+      "review": true
      }
     }
    }
@@ -15035,6 +14927,28 @@
    }
   },
   {
+   "barcode": "6951823340146",
+   "name": "סוכריות גומי SMOOSH",
+   "unit": "1.02",
+   "brand": "שאנטאו ווינגו רנימה",
+   "category": "סוכר",
+   "prices": {
+    "osherad_lod": {
+     "price": 59.9,
+     "deal": null
+    },
+    "osherad_kiryat_ono": {
+     "price": 49.9,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 1.0,
+      "name_in_store": "סוכריות גומי SMOOSH"
+     }
+    }
+   }
+  },
+  {
    "barcode": "7290122591422",
    "name": "סוכריות גומי מוברקות",
    "unit": "500 גרם",
@@ -15154,29 +15068,6 @@
    }
   },
   {
-   "barcode": "788792291171",
-   "name": "סוכריות גומי קוביות",
-   "unit": "100 גרם",
-   "brand": "גואנג דונג",
-   "category": "סוכר",
-   "prices": {
-    "osherad_lod": {
-     "price": 4.9,
-     "deal": null
-    },
-    "osherad_kiryat_ono": {
-     "price": 49.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.553,
-      "name_in_store": "סוכריות גומי SMOOSH",
-      "review": true
-     }
-    }
-   }
-  },
-  {
    "barcode": "7290020449856",
    "name": "סוכריות גומי קולה טע",
    "unit": "300 גרם",
@@ -15216,19 +15107,8 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 2.9,
-     "deal": {
-      "price": 2.0,
-      "terms": "לקריץ גומי 50 גרם  טנטה  5 ב 10",
-      "min_qty": 5,
-      "until": "2026-12-31"
-     },
-     "match": {
-      "by": "name",
-      "score": 0.64,
-      "name_in_store": "סוכריות גומי מוברק ב",
-      "review": true
-     }
+     "price": 14.9,
+     "deal": null
     }
    }
   },
@@ -15245,12 +15125,7 @@
     },
     "osherad_kiryat_ono": {
      "price": 14.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 1.0,
-      "name_in_store": "סוכריות גומי קפיצי ב"
-     }
+     "deal": null
     }
    }
   },
@@ -15267,12 +15142,7 @@
     },
     "osherad_kiryat_ono": {
      "price": 14.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 1.0,
-      "name_in_store": "סוכריות גומי קפיצי ב"
-     }
+     "deal": null
     }
    }
   },
@@ -16291,7 +16161,17 @@
     },
     "osherad_kiryat_ono": {
      "price": 9.9,
-     "deal": null
+     "deal": {
+      "price": 7.9,
+      "terms": "זוג עגבניות חתוכות  מאסטר שף  7.9 מוג 6",
+      "min_qty": 1,
+      "until": "2027-01-02"
+     },
+     "match": {
+      "by": "name",
+      "score": 1.0,
+      "name_in_store": "מארז עגבניות קוביות"
+     }
     }
    }
   },
@@ -16308,12 +16188,7 @@
     },
     "osherad_kiryat_ono": {
      "price": 9.9,
-     "deal": {
-      "price": 7.9,
-      "terms": "זוג עגבניות חתוכות  מאסטר שף  7.9 מוג 6",
-      "min_qty": 1,
-      "until": "2027-01-02"
-     },
+     "deal": null,
      "match": {
       "by": "name",
       "score": 0.658,
@@ -16411,8 +16286,13 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 14.9,
-     "deal": null
+     "price": 11.9,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 1.0,
+      "name_in_store": "ממרח עגבניות מיובשות"
+     }
     }
    }
   },
@@ -16570,29 +16450,19 @@
    }
   },
   {
-   "barcode": "7290019600060",
-   "name": "עגבניות שרי לובלו צי",
-   "unit": "900 גרם",
+   "barcode": "7290009004793",
+   "name": "עגבניות שרי לובלו מש",
+   "unit": "1",
    "brand": "אראל תוצרת חקלאית בע",
    "category": "עגבניות",
    "prices": {
     "osherad_lod": {
-     "price": 21.9,
-     "deal": {
-      "price": 15.0,
-      "terms": "מארז עגבניות שרי צימן 900 גרם 2 ב 30-",
-      "min_qty": 2,
-      "until": "2026-12-19"
-     }
+     "price": 20.9,
+     "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 20.9,
-     "deal": {
-      "price": 15.0,
-      "terms": "מארז עגבניות שרי צימן 900 גרם 2 ב 30-",
-      "min_qty": 2,
-      "until": "2026-12-19"
-     }
+     "price": 21.9,
+     "deal": null
     }
    }
   },
@@ -16756,33 +16626,6 @@
    }
   },
   {
-   "barcode": "7290002111085",
-   "name": "רוטב עגבניות מרוכז מ",
-   "unit": "100 גרם",
-   "brand": "זנלכל",
-   "category": "עגבניות",
-   "prices": {
-    "osherad_lod": {
-     "price": 2.2,
-     "deal": {
-      "price": 1.88,
-      "terms": "רוטב עגבניות 100 ג  מבורך 8 ב 15-",
-      "min_qty": 8,
-      "until": "2026-12-31"
-     }
-    },
-    "osherad_kiryat_ono": {
-     "price": 2.2,
-     "deal": {
-      "price": 1.88,
-      "terms": "רוטב עגבניות 100 ג  מבורך 8 ב 15-",
-      "min_qty": 8,
-      "until": "2026-12-31"
-     }
-    }
-   }
-  },
-  {
    "barcode": "7290020326898",
    "name": "רוטב עגבניות מרוכז מ",
    "unit": "400 גרם",
@@ -16805,6 +16648,33 @@
       "terms": "רוטב עגבניות מרוכז מאוד 400 גרם    2 ב 8",
       "min_qty": 2,
       "until": "2027-01-02"
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290002111085",
+   "name": "רוטב עגבניות מרוכז מ",
+   "unit": "100 גרם",
+   "brand": "זנלכל",
+   "category": "עגבניות",
+   "prices": {
+    "osherad_lod": {
+     "price": 2.2,
+     "deal": {
+      "price": 1.88,
+      "terms": "רוטב עגבניות 100 ג  מבורך 8 ב 15-",
+      "min_qty": 8,
+      "until": "2026-12-31"
+     }
+    },
+    "osherad_kiryat_ono": {
+     "price": 2.2,
+     "deal": {
+      "price": 1.88,
+      "terms": "רוטב עגבניות 100 ג  מבורך 8 ב 15-",
+      "min_qty": 8,
+      "until": "2026-12-31"
      }
     }
    }
@@ -17145,6 +17015,29 @@
    }
   },
   {
+   "barcode": "7290008631587",
+   "name": "ירכיים עוף קפוא אחדו",
+   "unit": "ק\"ג (שקיל)",
+   "brand": "סנטרל גלאט",
+   "category": "עוף",
+   "prices": {
+    "osherad_lod": {
+     "price": 39.9,
+     "deal": null
+    },
+    "yeshchesed": {
+     "price": 41.9,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.676,
+      "name_in_store": "ירכיים עוף \"יש\" קפוא",
+      "review": true
+     }
+    }
+   }
+  },
+  {
    "barcode": "7290002804802",
    "name": "ירכיים עוף קפוא דליק",
    "unit": "ק\"ג (שקיל)",
@@ -17186,6 +17079,23 @@
       "score": 0.774,
       "name_in_store": "ירכיים עוף קפוא גלאטיש"
      }
+    }
+   }
+  },
+  {
+   "barcode": "7290000632599",
+   "name": "ירכיים עוף קפוא עטרה",
+   "unit": "ק\"ג (שקיל)",
+   "brand": "עטרה",
+   "category": "עוף",
+   "prices": {
+    "osherad_lod": {
+     "price": 34.9,
+     "deal": null
+    },
+    "osherad_kiryat_ono": {
+     "price": 34.9,
+     "deal": null
     }
    }
   },
@@ -17662,6 +17572,23 @@
    }
   },
   {
+   "barcode": "7290013906694",
+   "name": "נקניקיות עוף טירת צב",
+   "unit": "1.5",
+   "brand": "טירת צבי",
+   "category": "עוף",
+   "prices": {
+    "osherad_lod": {
+     "price": 37.9,
+     "deal": null
+    },
+    "osherad_kiryat_ono": {
+     "price": 37.9,
+     "deal": null
+    }
+   }
+  },
+  {
    "barcode": "7290000364858",
    "name": "נקניקיות עוף טירת צב",
    "unit": "1",
@@ -17685,23 +17612,6 @@
       "min_qty": 2,
       "until": "2027-01-02"
      }
-    }
-   }
-  },
-  {
-   "barcode": "7290013906694",
-   "name": "נקניקיות עוף טירת צב",
-   "unit": "1.5",
-   "brand": "טירת צבי",
-   "category": "עוף",
-   "prices": {
-    "osherad_lod": {
-     "price": 37.9,
-     "deal": null
-    },
-    "osherad_kiryat_ono": {
-     "price": 37.9,
-     "deal": null
     }
    }
   },
@@ -17773,23 +17683,6 @@
    }
   },
   {
-   "barcode": "7290002296553",
-   "name": "נקניקיות עוף קראנץ'",
-   "unit": "900 גרם",
-   "brand": "קהילות",
-   "category": "עוף",
-   "prices": {
-    "osherad_lod": {
-     "price": 26.9,
-     "deal": null
-    },
-    "osherad_kiryat_ono": {
-     "price": 26.9,
-     "deal": null
-    }
-   }
-  },
-  {
    "barcode": "7290002296003",
    "name": "נקניקיות עוף קראנץ'",
    "unit": "1",
@@ -17802,6 +17695,23 @@
     },
     "osherad_kiryat_ono": {
      "price": 23.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290002296553",
+   "name": "נקניקיות עוף קראנץ'",
+   "unit": "900 גרם",
+   "brand": "קהילות",
+   "category": "עוף",
+   "prices": {
+    "osherad_lod": {
+     "price": 26.9,
+     "deal": null
+    },
+    "osherad_kiryat_ono": {
+     "price": 26.9,
      "deal": null
     }
    }
@@ -17852,8 +17762,13 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 59.9,
-     "deal": null
+     "price": 69.9,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 1.0,
+      "name_in_store": "סטייק פרגית עוף טרי"
+     }
     }
    }
   },
@@ -17869,13 +17784,12 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 69.9,
+     "price": 74.9,
      "deal": null,
      "match": {
       "by": "name",
-      "score": 0.668,
-      "name_in_store": "סטייק פרגית עוף טרי",
-      "review": true
+      "score": 1.0,
+      "name_in_store": "סטייק פרגית עוף קפוא"
      }
     }
    }
@@ -18019,12 +17933,7 @@
     },
     "osherad_kiryat_ono": {
      "price": 59.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 1.0,
-      "name_in_store": "פילה עוף טרי \"בוטיק"
-     }
+     "deal": null
     }
    }
   },
@@ -18040,8 +17949,14 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 59.9,
-     "deal": null
+     "price": 41.9,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.581,
+      "name_in_store": "פילה עוף טרי עטרה הר",
+      "review": true
+     }
     }
    }
   },
@@ -18057,14 +17972,8 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 41.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.581,
-      "name_in_store": "פילה עוף טרי עטרה הר",
-      "review": true
-     }
+     "price": 59.9,
+     "deal": null
     }
    }
   },
@@ -18164,7 +18073,7 @@
    }
   },
   {
-   "barcode": "7290002044956",
+   "barcode": "7290002731818",
    "name": "שוקיים עוף טרי \"בוטי",
    "unit": "ק\"ג (שקיל)",
    "brand": "נטו",
@@ -18192,18 +18101,12 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 28.9,
-     "deal": {
-      "price": 25.0,
-      "terms": "שוקיים עוף טרי  הכפר  2 ב 50",
-      "min_qty": 1.85,
-      "until": "2026-12-21"
-     },
+     "price": 49.9,
+     "deal": null,
      "match": {
       "by": "name",
-      "score": 0.713,
-      "name_in_store": "שוקיים עוף טרי עוף ה",
-      "review": true
+      "score": 1.0,
+      "name_in_store": "שוקיים עוף טרי \"בוטי"
      }
     }
    }
@@ -18354,14 +18257,14 @@
    }
   },
   {
-   "barcode": "7290002131595",
+   "barcode": "7290002731849",
    "name": "שניצל עוף טרי \"בוטיק",
    "unit": "ק\"ג (שקיל)",
    "brand": "עוף עוז",
    "category": "עוף",
    "prices": {
     "osherad_lod": {
-     "price": 49.9,
+     "price": 59.9,
      "deal": null
     },
     "osherad_kiryat_ono": {
@@ -18417,6 +18320,23 @@
     },
     "yeshchesed": {
      "price": 54.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290002505068",
+   "name": "שניצל עוף פרוס קפוא",
+   "unit": "ק\"ג (שקיל)",
+   "brand": "קהילות",
+   "category": "עוף",
+   "prices": {
+    "osherad_lod": {
+     "price": 49.9,
+     "deal": null
+    },
+    "yeshchesed": {
+     "price": 49.9,
      "deal": null
     }
    }
@@ -18546,6 +18466,23 @@
     },
     "osherad_kiryat_ono": {
      "price": 36.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290019205739",
+   "name": "מארז פסטרמה ברביקיו/",
+   "unit": "600 גרם",
+   "brand": "עוף טוב",
+   "category": "פסטה",
+   "prices": {
+    "osherad_lod": {
+     "price": 26.9,
+     "deal": null
+    },
+    "osherad_kiryat_ono": {
+     "price": 26.9,
      "deal": null
     }
    }
@@ -19043,12 +18980,12 @@
      }
     },
     "osherad_kiryat_ono": {
-     "price": 13.9,
-     "deal": {
-      "price": 12.5,
-      "terms": "פסטרמה דק דק   זוגלובק  2 ב 25",
-      "min_qty": 2,
-      "until": "2027-01-02"
+     "price": 12.9,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.821,
+      "name_in_store": "פסטרמה בדבש דק דק  י"
      }
     }
    }
@@ -19099,8 +19036,46 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 31.9,
+     "price": 14.9,
+     "deal": {
+      "price": 12.5,
+      "terms": "פסטרמה דק דק   זוגלובק  2 ב 25",
+      "min_qty": 2,
+      "until": "2027-01-02"
+     },
+     "match": {
+      "by": "name",
+      "score": 0.72,
+      "name_in_store": "פסטרמה בקר מעושנת דק"
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290002900566",
+   "name": "פסטרמה ברביקיו דל שו",
+   "unit": "360 גרם",
+   "brand": "טירת צבי",
+   "category": "פסטה",
+   "prices": {
+    "osherad_lod": {
+     "price": 29.9,
      "deal": null
+    },
+    "osherad_kiryat_ono": {
+     "price": 13.9,
+     "deal": {
+      "price": 12.5,
+      "terms": "פסטרמה דק דק   זוגלובק  2 ב 25",
+      "min_qty": 2,
+      "until": "2027-01-02"
+     },
+     "match": {
+      "by": "name",
+      "score": 0.583,
+      "name_in_store": "פסטרמה ברביקיו דק דק",
+      "review": true
+     }
     }
    }
   },
@@ -19121,12 +19096,12 @@
      }
     },
     "osherad_kiryat_ono": {
-     "price": 13.9,
-     "deal": {
-      "price": 12.5,
-      "terms": "פסטרמה דק דק   זוגלובק  2 ב 25",
-      "min_qty": 2,
-      "until": "2027-01-02"
+     "price": 12.9,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 1.0,
+      "name_in_store": "פסטרמה ברביקיו דק דק"
      }
     }
    }
@@ -19257,28 +19232,6 @@
     "osherad_kiryat_ono": {
      "price": 29.9,
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290019205937",
-   "name": "פסטרמה דק דק ברביקיו",
-   "unit": "110 גרם",
-   "brand": "עוף טוב",
-   "category": "פסטה",
-   "prices": {
-    "osherad_lod": {
-     "price": 14.9,
-     "deal": null
-    },
-    "osherad_kiryat_ono": {
-     "price": 12.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 1.0,
-      "name_in_store": "פסטרמה ברביקיו דק דק"
-     }
     }
    }
   },
@@ -19980,6 +19933,23 @@
    }
   },
   {
+   "barcode": "7290019196273",
+   "name": "טונה בשמן זית פילטונ",
+   "unit": "560",
+   "brand": "תעשיות פילטונה",
+   "category": "שמן",
+   "prices": {
+    "osherad_kiryat_ono": {
+     "price": 29.9,
+     "deal": null
+    },
+    "yeshchesed": {
+     "price": 29.9,
+     "deal": null
+    }
+   }
+  },
+  {
    "barcode": "7290005287527",
    "name": "טונה בשמן לימון ס.ק",
    "unit": "160 גרם",
@@ -19996,12 +19966,18 @@
      }
     },
     "osherad_kiryat_ono": {
-     "price": 6.9,
+     "price": 28.9,
      "deal": {
-      "price": 6.0,
-      "terms": "טונה בשמן  סטארקיסט  2 ב 12",
+      "price": 20.0,
+      "terms": "טונה בשמן זית  ריו מרה  3*80 גרם 2 ב 40",
       "min_qty": 2,
       "until": "2027-01-02"
+     },
+     "match": {
+      "by": "name",
+      "score": 0.606,
+      "name_in_store": "טונה בשמן זית לימון",
+      "review": true
      }
     }
    }
@@ -20067,12 +20043,18 @@
      }
     },
     "osherad_kiryat_ono": {
-     "price": 6.9,
+     "price": 12.9,
      "deal": {
-      "price": 6.0,
-      "terms": "טונה בשמן  סטארקיסט  2 ב 12",
+      "price": 10.0,
+      "terms": "סלט טונה / מעושנת /צילי  פילטונה  2 ב 20",
       "min_qty": 2,
-      "until": "2027-01-02"
+      "until": "2027-12-31"
+     },
+     "match": {
+      "by": "name",
+      "score": 0.68,
+      "name_in_store": "טונה בשמן חריף בטעם",
+      "review": true
      }
     }
    }
@@ -20185,21 +20167,17 @@
       "price": 10.9,
       "terms": "(רביעיית טונה בשמן  תומר  10.90 מ (3לוד",
       "min_qty": 1,
-      "until": "2027-01-02"
+      "until": "2026-12-19"
      }
     },
     "osherad_kiryat_ono": {
-     "price": 14.9,
-     "deal": {
-      "price": 13.0,
-      "terms": "רביעיית טונה בשמן  תומר  2 ב 26",
-      "min_qty": 2,
-      "until": "2027-01-02"
-     },
+     "price": 29.9,
+     "deal": null,
      "match": {
       "by": "name",
-      "score": 1.0,
-      "name_in_store": "נתחי טונה בהירה בשמן"
+      "score": 0.649,
+      "name_in_store": "נתחי טונה בשמן צמחי",
+      "review": true
      }
     }
    }
@@ -20218,29 +20196,6 @@
     "osherad_kiryat_ono": {
      "price": 13.9,
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "840762005161",
-   "name": "ספריי שמן אבוקדו גלי",
-   "unit": "142",
-   "brand": "פנטיסול אוי",
-   "category": "שמן",
-   "prices": {
-    "osherad_kiryat_ono": {
-     "price": 29.9,
-     "deal": null
-    },
-    "yeshchesed": {
-     "price": 34.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.566,
-      "name_in_store": "ספריי שמן אבוקדו 146 מ\"ל",
-      "review": true
-     }
     }
    }
   },
@@ -20483,18 +20438,39 @@
      }
     },
     "osherad_kiryat_ono": {
-     "price": 28.9,
+     "price": 14.9,
      "deal": {
-      "price": 20.0,
-      "terms": "טונה בשמן זית  ריו מרה  3*80 גרם 2 ב 40",
+      "price": 12.5,
+      "terms": "פילה טונה  עץ הזית  2 ב 25",
       "min_qty": 2,
       "until": "2027-01-02"
-     },
-     "match": {
-      "by": "name",
-      "score": 0.581,
-      "name_in_store": "טונה בשמן זית צ'ילי",
-      "review": true
+     }
+    }
+   }
+  },
+  {
+   "barcode": "7290017142203",
+   "name": "פילה טונה בשמן זית מ",
+   "unit": "120 גרם",
+   "brand": "יוניקורד ח.צ בע\"מ",
+   "category": "שמן",
+   "prices": {
+    "osherad_lod": {
+     "price": 14.9,
+     "deal": {
+      "price": 12.5,
+      "terms": "פילה טונה  עץ הזית  2 ב 25",
+      "min_qty": 2,
+      "until": "2027-01-02"
+     }
+    },
+    "osherad_kiryat_ono": {
+     "price": 14.9,
+     "deal": {
+      "price": 12.5,
+      "terms": "פילה טונה  עץ הזית  2 ב 25",
+      "min_qty": 2,
+      "until": "2027-01-02"
      }
     }
    }
@@ -20516,18 +20492,12 @@
      }
     },
     "osherad_kiryat_ono": {
-     "price": 28.9,
+     "price": 14.9,
      "deal": {
-      "price": 20.0,
-      "terms": "טונה בשמן זית  ריו מרה  3*80 גרם 2 ב 40",
+      "price": 12.5,
+      "terms": "פילה טונה  עץ הזית  2 ב 25",
       "min_qty": 2,
       "until": "2027-01-02"
-     },
-     "match": {
-      "by": "name",
-      "score": 0.611,
-      "name_in_store": "טונה בשמן זית לימון",
-      "review": true
      }
     }
    }
@@ -20613,7 +20583,13 @@
     },
     "osherad_kiryat_ono": {
      "price": 74.9,
-     "deal": null
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.608,
+      "name_in_store": "שמן אבוקדו אונגרס 1",
+      "review": true
+     }
     }
    }
   },
@@ -20645,6 +20621,45 @@
    }
   },
   {
+   "barcode": "7290002407348",
+   "name": "שמן זית כתית מעולה ג",
+   "unit": "750",
+   "brand": "גהשאן",
+   "category": "שמן",
+   "prices": {
+    "osherad_lod": {
+     "price": 29.9,
+     "deal": null
+    },
+    "osherad_kiryat_ono": {
+     "price": 26.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290019603498",
+   "name": "שמן זית כתית מעולה מ",
+   "unit": "750",
+   "brand": "MUELOLIVA",
+   "category": "שמן",
+   "prices": {
+    "osherad_kiryat_ono": {
+     "price": 23.9,
+     "deal": null
+    },
+    "yeshchesed": {
+     "price": 35.9,
+     "deal": null,
+     "match": {
+      "by": "name",
+      "score": 0.864,
+      "name_in_store": "שמן זית כתית מעולה 500 מ"
+     }
+    }
+   }
+  },
+  {
    "barcode": "7290020396297",
    "name": "שמן זית כתית מעולה ק",
    "unit": "750",
@@ -20661,12 +20676,12 @@
      }
     },
     "osherad_kiryat_ono": {
-     "price": 23.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.76,
-      "name_in_store": "שמן זית כתית מעולה מ"
+     "price": 19.9,
+     "deal": {
+      "price": 17.9,
+      "terms": "שמן זית כתית מעולה 17.9 מוג 3",
+      "min_qty": 1,
+      "until": "2027-01-02"
      }
     }
    }
@@ -20683,14 +20698,8 @@
      "deal": null
     },
     "osherad_kiryat_ono": {
-     "price": 24.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.577,
-      "name_in_store": "שמן זית כתית ספרדי ט",
-      "review": true
-     }
+     "price": 29.9,
+     "deal": null
     }
    }
   },
@@ -20938,34 +20947,6 @@
     "osherad_kiryat_ono": {
      "price": 15.9,
      "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290112498106",
-   "name": "תחליב פינוק שמן חוחו",
-   "unit": "700",
-   "brand": "יוניליוור",
-   "category": "שמן",
-   "prices": {
-    "osherad_lod": {
-     "price": 13.9,
-     "deal": {
-      "price": 7.9,
-      "terms": "תחליב  פינוק  7.9 מוג 3",
-      "min_qty": 1,
-      "until": "2027-01-02"
-     }
-    },
-    "yeshchesed": {
-     "price": 12.9,
-     "deal": null,
-     "match": {
-      "by": "name",
-      "score": 0.602,
-      "name_in_store": "תחליב פינוק+שמן מרוקא700",
-      "review": true
-     }
     }
    }
   },
@@ -21268,9 +21249,9 @@
    }
   },
   {
-   "barcode": "7290018825013",
+   "barcode": "7290009002980",
    "name": "תפוח אדמה אדום",
-   "unit": "0 יחידות",
+   "unit": "5",
    "brand": "אראל תוצרת חקלאית בע",
    "category": "תפוחי אדמה",
    "prices": {
@@ -22969,14 +22950,14 @@
    }
   },
   {
-   "barcode": "7290110118860",
-   "name": "פאנטה אורנג 1 ליטר",
-   "unit": "0",
+   "barcode": "7290110115302",
+   "name": "פאנטה אורנג זירו 1.5",
+   "unit": "1.5",
    "brand": "קוקה קולה",
    "category": "אורז",
    "prices": {
     "osherad_kiryat_ono": {
-     "price": 6.8,
+     "price": 8.2,
      "deal": null
     }
    }
@@ -24580,6 +24561,19 @@
    }
   },
   {
+   "barcode": "7290102398065",
+   "name": "חלב 3% טרה 2 ליטר וס",
+   "unit": "2",
+   "brand": "טרה",
+   "category": "חלב",
+   "prices": {
+    "osherad_kiryat_ono": {
+     "price": 14.4,
+     "deal": null
+    }
+   }
+  },
+  {
    "barcode": "7290004131074",
    "name": "חלב בקרטון 3% שומן 1 ל",
    "unit": "1 ליטר",
@@ -24666,6 +24660,19 @@
    "prices": {
     "yeshchesed": {
      "price": 18.2,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290116936291",
+   "name": "חלב תנובה 3% שומן 2 ליטר",
+   "unit": "2 ליטר",
+   "brand": "תנובה בע\"מ",
+   "category": "חלב",
+   "prices": {
+    "yeshchesed": {
+     "price": 14.7,
      "deal": null
     }
    }
@@ -25324,6 +25331,19 @@
    }
   },
   {
+   "barcode": "712963006288",
+   "name": "עלי שוקולד חלב",
+   "unit": "100 גרם",
+   "brand": "כללי",
+   "category": "חלב",
+   "prices": {
+    "yeshchesed": {
+     "price": 20.9,
+     "deal": null
+    }
+   }
+  },
+  {
    "barcode": "712963006295",
    "name": "עלי שוקולד חלב אגוזים",
    "unit": "100 גרם",
@@ -25582,21 +25602,15 @@
    }
   },
   {
-   "barcode": "7290112351104",
-   "name": "שוקולד חלב+פצפצי אורז100",
-   "unit": "100 גרם",
-   "brand": "שטראוס גרופ בע\"מ",
+   "barcode": "7290020449030",
+   "name": "שוקולד לבן קרם חלב",
+   "unit": "90 גרם",
+   "brand": "כללי",
    "category": "חלב",
    "prices": {
     "yeshchesed": {
-     "price": 8.5,
-     "deal": {
-      "price": 6.67,
-      "terms": "ישח 3ב20 שוקולד פרה 85-100 גרם",
-      "min_qty": 3,
-      "until": "2027-01-02",
-      "club_only": true
-     }
+     "price": 12.9,
+     "deal": null
     }
    }
   },
@@ -25634,24 +25648,6 @@
       "min_qty": 3,
       "until": "2027-01-02",
       "club_only": true
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290112351128",
-   "name": "שוקולד פרה חלב סוכרי",
-   "unit": "90",
-   "brand": "שטראוס",
-   "category": "חלב",
-   "prices": {
-    "osherad_kiryat_ono": {
-     "price": 8.5,
-     "deal": {
-      "price": 6.67,
-      "terms": "מגוון טבלאות שוקולד  פרה  3 ב 20",
-      "min_qty": 3,
-      "until": "2027-01-02"
      }
     }
    }
@@ -26017,19 +26013,6 @@
    "prices": {
     "yeshchesed": {
      "price": 16.7,
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290018440520",
-   "name": "סלט טונה מקסיקני 150 גרם",
-   "unit": "150 גרם",
-   "brand": "קאלוו קונסרבס ס.ל.יו. ,",
-   "category": "טונה",
-   "prices": {
-    "yeshchesed": {
-     "price": 14.9,
      "deal": null
     }
    }
@@ -26593,6 +26576,19 @@
    }
   },
   {
+   "barcode": "7290016967074",
+   "name": "לחם אנגל חיטה מלאה750ג",
+   "unit": "750 גרם",
+   "brand": "מאפיית שלמה א. אנגל",
+   "category": "לחם",
+   "prices": {
+    "yeshchesed": {
+     "price": 17.9,
+     "deal": null
+    }
+   }
+  },
+  {
    "barcode": "7290018500231",
    "name": "לחם בסגנון בריוש 750 גרם",
    "unit": "750 גרם",
@@ -26709,24 +26705,6 @@
    }
   },
   {
-   "barcode": "7290016867114",
-   "name": "לחם כוסמין 100% מלא",
-   "unit": "450",
-   "brand": "המאפה של דר מרק בריא",
-   "category": "לחם",
-   "prices": {
-    "osherad_kiryat_ono": {
-     "price": 17.9,
-     "deal": {
-      "price": 15.0,
-      "terms": "מגוון לחמי כוסמין  ד ר מרק  2 ב 30",
-      "min_qty": 2,
-      "until": "2027-01-02"
-     }
-    }
-   }
-  },
-  {
    "barcode": "7290016304404",
    "name": "לחם כוסמין 600 גרם",
    "unit": "600 גרם",
@@ -26735,6 +26713,19 @@
    "prices": {
     "yeshchesed": {
      "price": 12.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290017746906",
+   "name": "לחם כוסמין מלא כפרי",
+   "unit": "750",
+   "brand": "דוידוביץ",
+   "category": "לחם",
+   "prices": {
+    "osherad_kiryat_ono": {
+     "price": 16.9,
      "deal": null
     }
    }
@@ -26813,6 +26804,19 @@
    "prices": {
     "yeshchesed": {
      "price": 12.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290000498034",
+   "name": "לחם קמח מלא כוסמין E",
+   "unit": "750",
+   "brand": "מאפית י את א ברמן בע",
+   "category": "לחם",
+   "prices": {
+    "osherad_kiryat_ono": {
+     "price": 14.9,
      "deal": null
     }
    }
@@ -27693,7 +27697,7 @@
   },
   {
    "barcode": "7296073722731",
-   "name": "נייר טואלט לח 3*40י LU",
+   "name": "נייר טואלט לח 40*3י LU",
    "unit": "1 יחידות",
    "brand": "דינמיק",
    "category": "נייר טואלט",
@@ -28573,6 +28577,19 @@
    }
   },
   {
+   "barcode": "7290004460068",
+   "name": "סוכר דמררה דורומי  1",
+   "unit": "1.4",
+   "brand": "ליכה אגריקולה",
+   "category": "סוכר",
+   "prices": {
+    "osherad_kiryat_ono": {
+     "price": 9.9,
+     "deal": null
+    }
+   }
+  },
+  {
    "barcode": "7290006376046",
    "name": "סוכר דמררה פירימיום 1קג",
    "unit": "1 קילוגרם",
@@ -28693,7 +28710,7 @@
    "barcode": "7290000504025",
    "name": "סוכרזית 300 טבליות",
    "unit": "24 גרם",
-   "brand": "ביסקול בעמ",
+   "brand": "ביסקול בע''מ",
    "category": "סוכר",
    "prices": {
     "yeshchesed": {
@@ -28851,6 +28868,25 @@
    }
   },
   {
+   "barcode": "7290012206207",
+   "name": "סוכריות בטעמי פירות250ג",
+   "unit": "250 גרם",
+   "brand": "כללי",
+   "category": "סוכר",
+   "prices": {
+    "yeshchesed": {
+     "price": 19.9,
+     "deal": {
+      "price": 15.0,
+      "terms": "ישח 2ב30 סוכריות בטעמי פירות 250 גרם",
+      "min_qty": 2,
+      "until": "2027-01-02",
+      "club_only": true
+     }
+    }
+   }
+  },
+  {
    "barcode": "710497380911",
    "name": "סוכריות בצורת אבקה תותי",
    "unit": "120 גרם",
@@ -28890,6 +28926,24 @@
       "terms": "לקריץ גומי 50 גרם  טנטה  5 ב 10",
       "min_qty": 5,
       "until": "2026-12-31"
+     }
+    }
+   }
+  },
+  {
+   "barcode": "70970475351",
+   "name": "סוכריות ג'לי טרופי מ",
+   "unit": "120",
+   "brand": "גאסט בורן",
+   "category": "סוכר",
+   "prices": {
+    "osherad_kiryat_ono": {
+     "price": 10.9,
+     "deal": {
+      "price": 6.0,
+      "terms": "מגוון סוכרות   מייק אנד אייק  3 ב 18",
+      "min_qty": 3,
+      "until": "2027-01-02"
      }
     }
    }
@@ -29117,6 +29171,24 @@
    }
   },
   {
+   "barcode": "7290113455764",
+   "name": "סוכריות גומי מוברק ב",
+   "unit": "50",
+   "brand": "יקצ'י",
+   "category": "סוכר",
+   "prices": {
+    "osherad_kiryat_ono": {
+     "price": 2.9,
+     "deal": {
+      "price": 2.0,
+      "terms": "לקריץ גומי 50 גרם  טנטה  5 ב 10",
+      "min_qty": 5,
+      "until": "2026-12-31"
+     }
+    }
+   }
+  },
+  {
    "barcode": "788792290686",
    "name": "סוכריות גומי נחש חמו",
    "unit": "500 גרם",
@@ -29135,7 +29207,7 @@
    }
   },
   {
-   "barcode": "788792291188",
+   "barcode": "788792291171",
    "name": "סוכריות גומי קוביות",
    "unit": "100 גרם",
    "brand": "גואנג דונג",
@@ -29148,14 +29220,14 @@
    }
   },
   {
-   "barcode": "7290117906118",
-   "name": "סוכריות גומי קפיצי ב",
-   "unit": "300",
-   "brand": "טופ גאם",
+   "barcode": "788792291188",
+   "name": "סוכריות גומי קוביות",
+   "unit": "100 גרם",
+   "brand": "גואנג דונג",
    "category": "סוכר",
    "prices": {
-    "osherad_kiryat_ono": {
-     "price": 14.9,
+    "osherad_lod": {
+     "price": 4.9,
      "deal": null
     }
    }
@@ -29588,19 +29660,6 @@
    }
   },
   {
-   "barcode": "762497844832",
-   "name": "סוכריות סוויטדלס בטע",
-   "unit": "160 גרם",
-   "brand": "גואונונג באילין",
-   "category": "סוכר",
-   "prices": {
-    "osherad_lod": {
-     "price": 9.9,
-     "deal": null
-    }
-   }
-  },
-  {
    "barcode": "762497844818",
    "name": "סוכריות סוויטדלס בטע",
    "unit": "160 גרם",
@@ -29628,6 +29687,19 @@
   },
   {
    "barcode": "762497844801",
+   "name": "סוכריות סוויטדלס בטע",
+   "unit": "160 גרם",
+   "brand": "גואונונג באילין",
+   "category": "סוכר",
+   "prices": {
+    "osherad_lod": {
+     "price": 9.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "762497844832",
    "name": "סוכריות סוויטדלס בטע",
    "unit": "160 גרם",
    "brand": "גואונונג באילין",
@@ -30216,7 +30288,7 @@
   },
   {
    "barcode": "7290018989487",
-   "name": "מחית עגבניות טבעית3*400ג",
+   "name": "מחית עגבניות טבעית400*3ג",
    "unit": "1200 גרם",
    "brand": "זנלכל בע\"מ",
    "category": "עגבניות",
@@ -30228,14 +30300,14 @@
    }
   },
   {
-   "barcode": "7290112870254",
+   "barcode": "7290015569736",
    "name": "ממרח עגבניות מיובשות",
-   "unit": "190",
-   "brand": "בני דרום",
+   "unit": "220",
+   "brand": "פרסקו",
    "category": "עגבניות",
    "prices": {
     "osherad_kiryat_ono": {
-     "price": 11.9,
+     "price": 14.9,
      "deal": null
     }
    }
@@ -30460,6 +30532,19 @@
    "prices": {
     "yeshchesed": {
      "price": 8.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290000207063",
+   "name": "רוטב עגבניות  28% פר",
+   "unit": "240 גרם",
+   "brand": "זנלכל",
+   "category": "עגבניות",
+   "prices": {
+    "osherad_lod": {
+     "price": 5.5,
      "deal": null
     }
    }
@@ -30800,23 +30885,10 @@
    }
   },
   {
-   "barcode": "7290008631587",
-   "name": "ירכיים עוף קפוא אחדו",
+   "barcode": "7290002069577",
+   "name": "כבד עוף טרי פרימה",
    "unit": "ק\"ג (שקיל)",
-   "brand": "סנטרל גלאט",
-   "category": "עוף",
-   "prices": {
-    "osherad_lod": {
-     "price": 39.9,
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290004093082",
-   "name": "כבד עוף טרי עוף הכפר",
-   "unit": "ק\"ג (שקיל)",
-   "brand": "יסכה",
+   "brand": "עוף טוב",
    "category": "עוף",
    "prices": {
     "osherad_kiryat_ono": {
@@ -31303,10 +31375,10 @@
    }
   },
   {
-   "barcode": "7290004681173",
-   "name": "פילה עוף טרי \" בוטיק",
+   "barcode": "7290002131533",
+   "name": "פילה עוף טרי \"בוטיק",
    "unit": "ק\"ג (שקיל)",
-   "brand": "עטרה",
+   "brand": "נטו",
    "category": "עוף",
    "prices": {
     "osherad_kiryat_ono": {
@@ -31324,6 +31396,19 @@
    "prices": {
     "osherad_kiryat_ono": {
      "price": 41.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290002069881",
+   "name": "פילה עוף קפוא פרימה",
+   "unit": "ק\"ג (שקיל)",
+   "brand": "עוף טוב",
+   "category": "עוף",
+   "prices": {
+    "osherad_kiryat_ono": {
+     "price": 39.9,
      "deal": null
     }
    }
@@ -31493,19 +31578,6 @@
    "prices": {
     "yeshchesed": {
      "price": 19.9,
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290019205739",
-   "name": "מארז פסטרמה ברביקיו/",
-   "unit": "600",
-   "brand": "עוף טוב",
-   "category": "פסטה",
-   "prices": {
-    "osherad_kiryat_ono": {
-     "price": 26.9,
      "deal": null
     }
    }
@@ -32024,15 +32096,20 @@
    }
   },
   {
-   "barcode": "7290005996405",
-   "name": "פסטרמה בדבש דק דק  י",
+   "barcode": "7290012227974",
+   "name": "פסטרמה בדבש דק דק דק",
    "unit": "120",
-   "brand": "מעדני יחיעם 1993 בעמ",
+   "brand": "זוגלובק",
    "category": "פסטה",
    "prices": {
     "osherad_kiryat_ono": {
-     "price": 12.9,
-     "deal": null
+     "price": 13.9,
+     "deal": {
+      "price": 12.5,
+      "terms": "פסטרמה דק דק   זוגלובק  2 ב 25",
+      "min_qty": 2,
+      "until": "2027-01-02"
+     }
     }
    }
   },
@@ -32058,37 +32135,6 @@
    "prices": {
     "yeshchesed": {
      "price": 34.9,
-     "deal": null
-    }
-   }
-  },
-  {
-   "barcode": "7290109581712",
-   "name": "פסטרמה בקר מעושנת דק",
-   "unit": "120",
-   "brand": "זוגלובק",
-   "category": "פסטה",
-   "prices": {
-    "osherad_kiryat_ono": {
-     "price": 14.9,
-     "deal": {
-      "price": 12.5,
-      "terms": "פסטרמה דק דק   זוגלובק  2 ב 25",
-      "min_qty": 2,
-      "until": "2027-01-02"
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290002900566",
-   "name": "פסטרמה ברביקיו דל שו",
-   "unit": "360 גרם",
-   "brand": "טירת צבי",
-   "category": "פסטה",
-   "prices": {
-    "osherad_lod": {
-     "price": 29.9,
      "deal": null
     }
    }
@@ -33056,15 +33102,20 @@
    }
   },
   {
-   "barcode": "8004030103399",
-   "name": "טונה בשמן זית ריו מר",
-   "unit": "320",
+   "barcode": "8004030271425",
+   "name": "טונה בשמן זית צ'ילי",
+   "unit": "195",
    "brand": "בולטון",
    "category": "שמן",
    "prices": {
     "osherad_kiryat_ono": {
-     "price": 29.9,
-     "deal": null
+     "price": 28.9,
+     "deal": {
+      "price": 20.0,
+      "terms": "טונה בשמן זית  ריו מרה  3*80 גרם 2 ב 40",
+      "min_qty": 2,
+      "until": "2027-01-02"
+     }
     }
    }
   },
@@ -33087,19 +33138,32 @@
    }
   },
   {
-   "barcode": "7290019196297",
-   "name": "טונה בשמן חריף בטעם",
-   "unit": "280",
-   "brand": "תעשיות פילטונה",
+   "barcode": "8004030103399",
+   "name": "טונה בשמן זית ריו מר",
+   "unit": "320",
+   "brand": "בולטון",
    "category": "שמן",
    "prices": {
     "osherad_kiryat_ono": {
-     "price": 12.9,
+     "price": 29.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290005287527",
+   "name": "טונה בשמן לימון ס.ק",
+   "unit": "160",
+   "brand": "סטארקיסט",
+   "category": "שמן",
+   "prices": {
+    "osherad_kiryat_ono": {
+     "price": 6.9,
      "deal": {
-      "price": 10.0,
-      "terms": "סלט טונה / מעושנת /צילי  פילטונה  2 ב 20",
+      "price": 6.0,
+      "terms": "טונה בשמן  סטארקיסט  2 ב 12",
       "min_qty": 2,
-      "until": "2027-12-31"
+      "until": "2027-01-02"
      }
     }
    }
@@ -33127,6 +33191,24 @@
     "osherad_kiryat_ono": {
      "price": 31.9,
      "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290005287510",
+   "name": "טונה בשמן פלפל חריף",
+   "unit": "160",
+   "brand": "סטארקיסט",
+   "category": "שמן",
+   "prices": {
+    "osherad_kiryat_ono": {
+     "price": 6.9,
+     "deal": {
+      "price": 6.0,
+      "terms": "טונה בשמן  סטארקיסט  2 ב 12",
+      "min_qty": 2,
+      "until": "2027-01-02"
+     }
     }
    }
   },
@@ -33191,6 +33273,19 @@
    "prices": {
     "yeshchesed": {
      "price": 16.4,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290014973978",
+   "name": "מקרל מעושן פרוס בשמן",
+   "unit": "500 גרם",
+   "brand": "הרמס דגים בע\"מ",
+   "category": "שמן",
+   "prices": {
+    "osherad_lod": {
+     "price": 39.9,
      "deal": null
     }
    }
@@ -33275,6 +33370,19 @@
    "prices": {
     "yeshchesed": {
      "price": 13.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "43427269001",
+   "name": "ספריי שמן אבוקדו 146 מ\"ל",
+   "unit": "146 מיליליטר",
+   "brand": "פולמר דוולופמנט",
+   "category": "שמן",
+   "prices": {
+    "yeshchesed": {
+     "price": 34.9,
      "deal": null
     }
    }
@@ -33492,60 +33600,6 @@
    }
   },
   {
-   "barcode": "7290017142180",
-   "name": "פילה טונה בשמן זית ו",
-   "unit": "120",
-   "brand": "יוניקורד ח.צ בע\"מ",
-   "category": "שמן",
-   "prices": {
-    "osherad_kiryat_ono": {
-     "price": 14.9,
-     "deal": {
-      "price": 12.5,
-      "terms": "פילה טונה  עץ הזית  2 ב 25",
-      "min_qty": 2,
-      "until": "2027-01-02"
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290017142203",
-   "name": "פילה טונה בשמן זית מ",
-   "unit": "120",
-   "brand": "יוניקורד ח.צ בע\"מ",
-   "category": "שמן",
-   "prices": {
-    "osherad_kiryat_ono": {
-     "price": 14.9,
-     "deal": {
-      "price": 12.5,
-      "terms": "פילה טונה  עץ הזית  2 ב 25",
-      "min_qty": 2,
-      "until": "2027-01-02"
-     }
-    }
-   }
-  },
-  {
-   "barcode": "7290017142166",
-   "name": "פילה טונה בשמן זית ע",
-   "unit": "120",
-   "brand": "יוניקורד ח.צ בע\"מ",
-   "category": "שמן",
-   "prices": {
-    "osherad_kiryat_ono": {
-     "price": 14.9,
-     "deal": {
-      "price": 12.5,
-      "terms": "פילה טונה  עץ הזית  2 ב 25",
-      "min_qty": 2,
-      "until": "2027-01-02"
-     }
-    }
-   }
-  },
-  {
    "barcode": "7290112499448",
    "name": "פינוק מרכך שמן מרוקאי700",
    "unit": "700 מיליליטר",
@@ -33630,10 +33684,10 @@
    }
   },
   {
-   "barcode": "23005001544",
-   "name": "שמן אבוקדו אונגרס 1",
+   "barcode": "77028164991",
+   "name": "שמן אבוקדו טונלי 1 ל",
    "unit": "1",
-   "brand": "איטוס",
+   "brand": "פוד אירוסולס ספיין א",
    "category": "שמן",
    "prices": {
     "osherad_kiryat_ono": {
@@ -33713,24 +33767,6 @@
    }
   },
   {
-   "barcode": "7290020396297",
-   "name": "שמן זית כתית מעולה ק",
-   "unit": "750",
-   "brand": "פריאולי",
-   "category": "שמן",
-   "prices": {
-    "osherad_kiryat_ono": {
-     "price": 19.9,
-     "deal": {
-      "price": 17.9,
-      "terms": "שמן זית כתית מעולה 17.9 מוג 3",
-      "min_qty": 1,
-      "until": "2027-01-02"
-     }
-    }
-   }
-  },
-  {
    "barcode": "7296073703785",
    "name": "שמן זית כתית נריה 750מ\"ל",
    "unit": "750 מיליליטר",
@@ -33750,14 +33786,14 @@
    }
   },
   {
-   "barcode": "7290010429554",
-   "name": "שמן זית כתית קלאסי י",
+   "barcode": "7290005437212",
+   "name": "שמן זית כתית ספרדי ט",
    "unit": "750",
-   "brand": "יד מרדכי",
+   "brand": "סובנה",
    "category": "שמן",
    "prices": {
     "osherad_kiryat_ono": {
-     "price": 29.9,
+     "price": 24.9,
      "deal": null
     }
    }
@@ -33888,6 +33924,19 @@
    "prices": {
     "yeshchesed": {
      "price": 23.9,
+     "deal": null
+    }
+   }
+  },
+  {
+   "barcode": "7290001855232",
+   "name": "שמן למאור מרום הגליל",
+   "unit": "1",
+   "brand": "ירושלים שיווק שמן זי",
+   "category": "שמן",
+   "prices": {
+    "osherad_kiryat_ono": {
+     "price": 9.9,
      "deal": null
     }
    }
@@ -34113,6 +34162,19 @@
       "min_qty": 2,
       "until": "2027-01-02"
      }
+    }
+   }
+  },
+  {
+   "barcode": "7290112499462",
+   "name": "תחליב פינוק+שמן קוקוס700",
+   "unit": "700 מיליליטר",
+   "brand": "יוניליוור ישראל טיפוח",
+   "category": "שמן",
+   "prices": {
+    "yeshchesed": {
+     "price": 12.9,
+     "deal": null
     }
    }
   },
